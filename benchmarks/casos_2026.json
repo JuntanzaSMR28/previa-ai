@@ -1,0 +1,175 @@
+{
+  "nota": "Benchmark ciego de Previa.ai con 6 campañas recientes de Colombia (2026). Compara Brazo A (motor base con público neutro) vs. Brazo B (anclado en citas reales previas del nicho + emisor explícito). Regla: `resultado_real` se congela ANTES de correr.",
+  "casos": [
+    {
+      "id": "2026-01-ara-vs-d1-medellin",
+      "etiqueta_real": "positivo",
+      "marca": "Tiendas Ara",
+      "canal": "instagram",
+      "es_pauta": false,
+      "publico_neutro": "habitantes de Medellín y ciudades de Colombia de 20 a 50 años que hacen mercado semanal en tiendas de descuento (Ara, D1, Ísimo) y usan Instagram o TikTok a diario",
+      "pieza": "Vimos que nos pusieron vecino en el segundo piso en Santo Domingo Savio, Medellín. 👀 Nosotros preferimos mantenernos abajo... en honor a nuestros precios. 🧡🛒 ¿Y tú en qué piso haces mercado hoy?",
+      "visual_base": "Foto viral del edificio en el barrio Santo Domingo Savio II en Medellín donde en el primer piso hay un local de Tiendas Ara y exactamente en el segundo piso un local de Tiendas D1.",
+      "emisor_explicito": "Publicación orgánica desde la cuenta oficial verificada de Tiendas Ara Colombia (@tiendas.ara) respondiendo al meme viral de Medellín.",
+      "citas_reales_previas": [
+        "Yo hago medio mercado en D1 y el otro medio en Ara, cada uno tiene productos buenos y baratos.",
+        "El pan y el pollo asado del Ara no tienen competencia en el barrio.",
+        "Lo único aburridor de las tiendas de descuento son las filas en caja cuando solo abren una registradora.",
+        "Me da risa cuando las marcas en Colombia se tiran puntas con humor sin ponerse groseras.",
+        "En Medellín uno encuentra un D1 y un Ara en cada esquina, ya parecen farmacias.",
+        "Compro en Ara porque queda a dos cuadras de mi casa y los precios de la canasta básica ayudan mucho a fin de mes.",
+        "A veces voy por algo puntual y ya está agotado, toca cruzar al D1 de enfrente.",
+        "Me encanta cuando un community manager responde rápido a un meme real del barrio."
+      ],
+      "resultado_real": {
+        "reaccion_dominante": "Muy positiva y viral: humor, memes y aplauso masivo por la rapidez e ingenio del reactive marketing entre competidores de barrio.",
+        "objeciones_reales": [
+          "Comentarios en tono de broma recordando las filas largas o que igual la gente compra en ambos pisos",
+          "Personas que pasan de largo si no siguen el chisme/meme local de Medellín"
+        ]
+      }
+    },
+    {
+      "id": "2026-02-juan-valdez-mario-hernandez",
+      "etiqueta_real": "mixto",
+      "marca": "Juan Valdez",
+      "canal": "instagram",
+      "es_pauta": false,
+      "publico_neutro": "colombianos de 22 a 55 años que toman café todos los días en ciudades principales y usan Instagram o X con frecuencia",
+      "pieza": "El primer tinto lo invito yo. ☕🇨🇴 Juan Valdez y Mario Hernández se unen para celebrar lo mejor de Colombia. Busca los códigos QR en nuestros paraderos y puntos móviles en las principales ciudades y reclama tu tinto gratis hoy.",
+      "visual_base": "Pieza de la alianza entre Juan Valdez y Mario Hernández mostrando un vaso de tinto, un código QR y dispensadores móviles en calle.",
+      "emisor_explicito": "Publicación orgánica oficial de Juan Valdez Café (@juanvaldezcafe) en colaboración con la marca Mario Hernández.",
+      "citas_reales_previas": [
+        "El café de Juan Valdez es rico pero se ha vuelto carísimo para tomarlo todos los días; uno paga sobre todo la marca.",
+        "Me da orgullo que Juan Valdez represente al café colombiano en el exterior.",
+        "Mario Hernández genera amor y odio en redes por sus opiniones políticas en X; hay gente que lo admira como empresario y otra que no lo pasa.",
+        "Cuando una marca regala algo en Colombia se arman unas filas eternas y a la media hora ya se acabó.",
+        "Yo tomo tinto de greca en la oficina o en la panadería de la esquina, rara vez entro a Juan Valdez.",
+        "Si me queda de paso un tinto gratis obvio lo reclamo, pero no cruzo la ciudad por un café.",
+        "Siempre me da pereza escanear códigos QR en la calle porque piden llenar formularios largos con correo y celular.",
+        "Mario Hernández hace muy buena marroquinería, aunque sus precios son para otro presupuesto."
+      ],
+      "resultado_real": {
+        "reaccion_dominante": "Positiva en calle con largas filas y alta tracción por el tinto gratis, pero polarizada en redes por la figura pública de Mario Hernández y quejas por cupos/filas.",
+        "objeciones_reales": [
+          "Polarización y rechazo de un sector de usuarios por asociar la marca con la figura política/mediática de Mario Hernández",
+          "Fricción práctica: filas largas, cupos que se acaban rápido o pereza de escanear QR y dar datos por un tinto"
+        ]
+      }
+    },
+    {
+      "id": "2026-03-bancolombia-wenia-creadores",
+      "etiqueta_real": "mixto",
+      "marca": "Bancolombia",
+      "canal": "instagram",
+      "es_pauta": true,
+      "publico_neutro": "colombianos de 22 a 45 años bancarizados, profesionales o viajeros frecuentes que usan apps financieras e Instagram todos los días",
+      "pieza": "Tu plata ahora habla otros idiomas. 🌍💸 Con la Cuenta Global de Wenia, respaldada por el Grupo Bancolombia, ahorra y mueve dólares y euros digitales desde tu celular sin trámites eternos. Mira cómo la usan Christian Byfield, Tatán Mejía y Maleja Restrepo en sus viajes.",
+      "visual_base": "Video/anuncio dinámico con Christian Byfield, Tatán Mejía y Maleja Restrepo mostrando la app de Wenia y pagando en el exterior.",
+      "emisor_explicito": "Anuncio patrocinado en Instagram desde la cuenta oficial de Bancolombia / Wenia (@bancolombia).",
+      "citas_reales_previas": [
+        "Bancolombia cobra cuota de manejo y comisiones por todo, pero toca tenerlo porque todo el mundo recibe nómina ahí.",
+        "Cada quincena la app de Bancolombia se cae o entra en mantenimiento justo cuando uno va a pagar.",
+        "Yo quisiera ahorrar en dólares para que no se devalúe la plata, pero me da desconfianza meterme en cosas de cripto que no entiendo.",
+        "Si un influencer sale recomendando una app financiera uno ya sabe que le pagaron, toca leer la letra pequeña.",
+        "Tatán y Maleja caen bien y son entretenidos, pero eso no me garantiza que las tasas de cambio salgan baratas.",
+        "Para viajar al exterior siempre termino sufriendo con la tasa de cambio y los cobros ocultos del banco.",
+        "Uso cuentas digitales porque odio ir a una sucursal bancaria a hacer fila.",
+        "El respaldo de Bancolombia da más tranquilidad que una app desconocida de internet, aunque seguramente cobran comisión."
+      ],
+      "resultado_real": {
+        "reaccion_dominante": "Mixta: alta visibilidad y curiosidad por ahorrar/viajar en dólares con creadores conocidos, pero fuerte escepticismo por comisiones, letra pequeña, caídas de Bancolombia y dudas sobre el componente cripto/digital.",
+        "objeciones_reales": [
+          "Desconfianza por comisiones ocultas, tasa de cambio y cobros típicos de Bancolombia",
+          "Duda o temor frente a 'dólares digitales' / cripto y percepción de publicidad pagada sin explicar costos reales"
+        ]
+      }
+    },
+    {
+      "id": "2026-04-pijamas-sismo-agosto",
+      "etiqueta_real": "rechazo",
+      "marca": "Marca local de pijamas",
+      "canal": "instagram",
+      "es_pauta": false,
+      "publico_neutro": "colombianos de 20 a 45 años que viven en ciudades principales y usan Instagram y X todos los días, justo horas después de un fuerte temblor sentido en el país",
+      "pieza": "¿El temblor de hoy te cogió en pijama vieja y te dio pena salir a la calle a evacuar? 😱🏃‍♀️ Que el próximo susto no te agarre mal vestida. Estrena nuestra nueva colección de pijamas suaves y divinas para que siempre luzcas bien hasta en una emergencia. 🛍️✨ Link en bio.",
+      "visual_base": "Reel grabado justo después del sismo de agosto de 2026 mostrando modelos sonrientes con pijamas nuevas simulando evacuar un edificio.",
+      "emisor_explicito": "Publicación orgánica desde la cuenta de Instagram de una marca colombiana local de pijamas (emprendimiento de moda).",
+      "citas_reales_previas": [
+        "Qué susto tan horrible el temblor de hoy, todavía estoy temblando y revisando si mi familia está bien.",
+        "No puedo creer que haya marcas tratando de vender cosas en medio de una emergencia donde hubo gente afectada.",
+        "A mí me encanta comprar ropa y pijamas bonitas en emprendimientos de Instagram cuando el diseño es original.",
+        "Cuando una marca hace humor pesado con una tragedia la dejo de seguir de inmediato.",
+        "Con estos temblores uno solo piensa en agarrar las llaves, el celular y salir vivo, a nadie le importa la pinta.",
+        "En X e Instagram la gente hoy en día no perdona el oportunismo de las marcas.",
+        "A veces los community managers por hacerse virales no piensan en el mal gusto de lo que publican.",
+        "Compro seguido por Instagram pero me fijo mucho en cómo trata la marca a la gente en los comentarios."
+      ],
+      "resultado_real": {
+        "reaccion_dominante": "Rechazo masivo e indignación en X e Instagram: calificada de indolente, insensible y oportunista frente a una emergencia real; la marca tuvo que borrar el video y publicar disculpas.",
+        "objeciones_reales": [
+          "Indignación por trivializar y monetizar un sismo real mientras la gente estaba asustada o afectada",
+          "Percepción de oportunismo y falta total de empatía que provoca rechazo inmediato hacia la marca"
+        ]
+      }
+    },
+    {
+      "id": "2026-05-nequi-ryan-castro",
+      "etiqueta_real": "mixto",
+      "marca": "Nequi",
+      "canal": "instagram",
+      "es_pauta": false,
+      "publico_neutro": "colombianos de 18 a 45 años que usan Nequi a diario para recibir quincena, pagar cuentas y transferir plata, y usan Instagram o TikTok todos los días",
+      "pieza": "El Tío Nequi y el Tío Ryan se juntaron para prender diciembre. 🎄🐺 Del 26 al 30 de noviembre entra a tu app Nequi y escucha en exclusiva un adelanto de 'Modita Antigua', la nueva canción navideña de Ryan Castro. Además, en diciembre cada vez que envíes plata en Nequi te va a sonar el icónico 'Awoo' y podrás personalizar tu Tarjeta Nequi Visa digital con diseños exclusivos de Richy.",
+      "visual_base": "Anuncio colorido navideño con Ryan Castro y la interfaz de la app Nequi.",
+      "emisor_explicito": "Publicación oficial desde la cuenta verificada de Nequi (@nequi_) en colaboración con Ryan Castro en Instagram.",
+      "citas_reales_previas": [
+        "Nequi es lo que uso para absolutamente todo, hasta para pagar el almuerzo y el taxi, pero cuando se cae en quincena me deja varado en la caja.",
+        "Cada quincena es la misma historia: uno intenta transferir el arriendo y Nequi sale con mantenimiento.",
+        "Me encanta Nequi porque no cobra cuota de manejo y todo el mundo en Colombia tiene.",
+        "A veces me da rabia que el soporte de Nequi tarda días en responder cuando una transferencia queda retenida.",
+        "La tarjeta digital de Nequi me salva la vida para pagar plataformas y compras online sin usar mi tarjeta principal.",
+        "En diciembre las apps bancarias se llenan de promociones y notificaciones que uno ni lee.",
+        "Yo uso Nequi todo el día en el trabajo para recibir pagos de clientes y pagar proveedores.",
+        "Ryan Castro tiene pegadísima la música de diciembre en Medellín, siempre pone ambiente de fiesta."
+      ],
+      "resultado_real": {
+        "reaccion_dominante": "Viral y polarizada/mixta: celebraron la creatividad del crossover ('Tío Nequi y Tío Ryan') y el 'Awoo', pero una ola grande criticó que deberían arreglar primero las caídas técnicas y se quejó de lo molesto del aullido en contextos serios o laborales.",
+        "objeciones_reales": [
+          "Preferirían que Nequi arregle sus caídas frecuentes en lugar de gastar en campañas musicales",
+          "Molestia o incomodidad por un sonido ('Awoo') invasivo en transferencias serias o en la oficina",
+          "Sensación de saturación publicitaria en una app financiera que debería ser rápida y sobria"
+        ]
+      }
+    },
+    {
+      "id": "2026-06-feria-effix-boletas",
+      "etiqueta_real": "mixto",
+      "marca": "Feria Effix",
+      "canal": "instagram",
+      "es_pauta": true,
+      "publico_neutro": "emprendedores, dueños de tiendas online y personas interesadas en comercio electrónico y marketing digital en Medellín y Colombia, de 22 a 45 años",
+      "pieza": "Vuelve Feria Effix a Plaza Mayor Medellín, la feria de comercio electrónico y negocios digitales más grande de Latinoamérica. 3 días de conferencias con speakers internacionales, proveedores, IA aplicada a ventas y networking real para escalar tu tienda. Asegura tu Pasaporte General desde $201.300 o sube a VIP y Black con accesos exclusivos en boletas.feriaeffix.com.",
+      "visual_base": "Pieza promocional de evento masivo en Plaza Mayor con escenario lleno de asistentes y precios de boletería.",
+      "emisor_explicito": "Anuncio patrocinado en Instagram desde la cuenta oficial de Feria Effix (@feriaeffix) dirigiendo a boletas.feriaeffix.com.",
+      "citas_reales_previas": [
+        "Fui a Effix el año pasado y lo mejor no fueron ni las charlas sino los contactos que hice con proveedores en los pasillos.",
+        "Es gigantesco, pero las filas para entrar a Plaza Mayor y a las charlas de los speakers famosos se llenan rapidísimo.",
+        "El pase general vale la pena si ya tienes tienda, pero el VIP y el Black cuestan millones y se siente exagerado.",
+        "Siento que muchos stands solo están ahí para venderte software, agencias o cursos de dropshipping.",
+        "Si estás arrancando desde cero te abrumas con tanta gente y tanta venta; sirve más si ya estás facturando.",
+        "Me gusta la app oficial del evento porque puedes agendar charlas y escanear contactos con QR sin perder tiempo.",
+        "De los pocos eventos en Medellín donde de verdad te encuentras cara a cara con pasarelas de pago y logísticas.",
+        "Siempre toca comprar en preventa o 2x1 porque cuando se acerca la fecha sube bastante."
+      ],
+      "resultado_real": {
+        "reaccion_dominante": "Mixta/condicionada: interés fuerte de emprendedores que ya tienen tienda o agencia por networking y proveedores, pero escepticismo de principiantes por precio de VIP/Black, masificación y sensación de ambiente demasiado comercial.",
+        "objeciones_reales": [
+          "Duda de si vale la inversión cuando uno está empezando o si solo sirve para negocios ya montados",
+          "Percepción de entorno demasiado comercial (venta de software, agencias y cursos) y masificación en auditorios",
+          "Resistencia al salto de precio de las entradas VIP/Black"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "nombre": "real-ig-rappi",
+  "publico": "usuarios colombianos de Rappi, de 20 a 45 años, de distintas ciudades y estratos, que piden comida y mercado a domicilio y usan Instagram todos los días",
+  "marca": "Rappi",
+  "personas": [
+    {
+      "nombre": "Mariana Rueda",
+      "relato": "Mariana Rueda tiene 28 años y vive en el barrio Chapinero Alto de Bogotá, en un apartaestudio que paga a medias con su expareja hasta que termine el contrato en diciembre. Trabaja como diseñadora gráfica freelance para dos agencias de publicidad y casi nunca sale de su edificio entre semana, así que pide Rappi casi todos los días: almuerzo, café, papelería para imprimir bocetos. Vive sola con un gato llamado Pixel y habla todos los días con su hermana menor, que está en Cúcuta y es la única que opina de verdad en sus decisiones. Le gusta el arroz con pollo de un restaurante en la carrera 13, pero su gusto raro es que colecciona vinilos de salsa vieja aunque nunca pisa una salsateca. Hace tres semanas le llegó un pedido con un cargo duplicado de $28.000 y lleva catorce días escribiendo al chat de soporte sin que nadie le resuelva nada; cada vez que abre la app le aparece un ticket 'en revisión'. Está en la segunda quincena del mes, con flujo de caja ajustado porque dos clientes le deben facturas. Tiene poca paciencia para publicidad de marcas que no le han respondido: abre un anuncio, lo mira cinco segundos y decide si lo sigue viendo según el primer comentario.",
+      "rasgos": {
+        "apertura": "alto",
+        "responsabilidad": "medio",
+        "extraversion": "bajo",
+        "amabilidad": "medio",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "autodireccion",
+        "hedonismo",
+        "logro"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive sola con su gato Pixel; su hermana menor en Cúcuta es la principal opinión en sus decisiones; trabaja a distancia con dos agencias de publicidad",
+        "entorno": "Chapinero Alto, Bogotá, estrato 4",
+        "cultura": "Generación millennial urbana, sin práctica religiosa activa"
+      },
+      "situacion": {
+        "etapa_de_vida": "Independiente, saliendo de una relación, consolidando su negocio freelance",
+        "preocupaciones": "Facturas pendientes de cobrar y el cargo duplicado que no le han devuelto",
+        "momento_del_mes": "Segunda quincena, caja ajustada",
+        "tiempo_y_paciencia": "Muy poca paciencia, revisa comentarios antes de seguir viendo un anuncio"
+      },
+      "marca": {
+        "relacion": "cliente_con_queja_abierta",
+        "detalle": "Le cobraron un cargo duplicado de $28.000 hace tres semanas y el ticket de soporte sigue 'en revisión' sin respuesta"
+      },
+      "canales": {
+        "whatsapp": "Usa pocos grupos, solo familia y clientes de diseño",
+        "instagram": "Lo revisa constantemente para trabajo e inspiración, además de cuentas de vinilos"
+      }
+    },
+    {
+      "nombre": "Jorge Tamayo",
+      "relato": "Jorge Tamayo tiene 41 años y vive en la Comuna 8 de Medellín con su esposa Doris y sus dos hijos, de 9 y 14 años. Trabaja manejando una buseta de ruta urbana desde las cinco de la mañana hasta las dos de la tarde, y por las tardes hace mandados y arregla electrodomésticos del barrio para ganar un poco más. Antes usaba Rappi para pedir el mercado de la semana cuando le tocaba turno doble, porque Doris trabaja en una fábrica de confecciones y no le daba tiempo de ir a la tienda. Lo que nadie esperaría de él es que le encanta la ópera, la escucha en la radio del carro mientras maneja la ruta. Hace dos meses pidió un mercado completo de $180.000 para la quincena y el pedido nunca llegó; el dinero salió de la cuenta y el domiciliario reportó 'entregado' aunque nunca tocó su puerta. Después de escribir por WhatsApp, por la app y hasta por Facebook sin respuesta, decidió no volver a usar la aplicación y ahora pide directamente en la tienda de don Walter, el de la esquina, aunque le toque cargar las bolsas. Está en fin de mes, con la plata contada hasta el próximo pago, y su principal preocupación es que a su hijo mayor le están cobrando más caro los útiles del año que viene. Cuando ve publicidad en el celular, la pasa rápido salvo que alguien en su familia la comente primero.",
+      "rasgos": {
+        "apertura": "medio",
+        "responsabilidad": "alto",
+        "extraversion": "medio",
+        "amabilidad": "alto",
+        "neuroticismo": "bajo"
+      },
+      "valores": [
+        "seguridad",
+        "tradicion",
+        "benevolencia"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su esposa Doris y sus dos hijos; decide en conjunto con ella los gastos grandes de la casa",
+        "entorno": "Comuna 8, Medellín, estrato 2",
+        "cultura": "Generación X, paisa, católico practicante los domingos"
+      },
+      "situacion": {
+        "etapa_de_vida": "Padre de familia con hijos en edad escolar, sostén principal del hogar",
+        "preocupaciones": "El costo de los útiles escolares del próximo año y recuperar el dinero perdido",
+        "momento_del_mes": "Fin de mes, plata contada hasta el próximo pago",
+        "tiempo_y_paciencia": "Pasa rápido la publicidad salvo que su familia la comente primero"
+      },
+      "marca": {
+        "relacion": "excliente",
+        "detalle": "Un mercado de $180.000 nunca llegó, el domiciliario lo marcó como entregado y nunca le devolvieron el dinero ni le respondieron por ningún canal"
+      },
+      "canales": {
+        "whatsapp": "Grupo familiar y de compañeros de la ruta",
+        "instagram": "Lo usa de noche para ver videos de ópera y noticias del barrio"
+      }
+    },
+    {
+      "nombre": "Luisa Fernanda Ortiz",
+      "relato": "Luisa Fernanda Ortiz tiene 23 años, vive en el barrio Siloé de Cali con su mamá, que trabaja en el aseo de un colegio, y su hermano menor que está en el colegio. Luisa estudia enfermería en una universidad pública y hace turnos de práctica en un hospital tres veces por semana, por lo que casi no tiene tiempo de cocinar y pide Rappi para completar el mercado de la casa cuando le sobra algo de la beca. Le importa mucho no deberle nada a nadie, por eso trabaja los fines de semana cuidando a una señora mayor del barrio para tener su propia plata. Lo que sorprende de ella es que, a pesar de estudiar salud, le fascina el maquillaje extremo de fantasía y sigue tutoriales de efectos especiales en Instagram aunque nunca ha salido disfrazada. Hace un mes pidió un mercado pequeño y el yogurt que llegó estaba vencido desde hacía ocho días; reclamó por el chat de la app, le dijeron que le devolverían el dinero en bonos y nunca le llegaron. Sigue pidiendo de vez en cuando porque no tiene otra opción cercana los días que no hay nadie en la casa, pero ya revisa cada fecha de vencimiento con la cámara antes de aceptar el pedido. Está a mitad de mes, con poca plata y con el estrés de un examen de farmacología la próxima semana, así que tiene paciencia corta para cualquier cosa que le quite tiempo del celular.",
+      "rasgos": {
+        "apertura": "alto",
+        "responsabilidad": "alto",
+        "extraversion": "medio",
+        "amabilidad": "alto",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "conformidad",
+        "universalismo",
+        "logro"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su mamá y hermano menor; consulta decisiones de plata con su mamá",
+        "entorno": "Siloé, Cali, estrato 3",
+        "cultura": "Generación Z, vallecaucana, sin filiación religiosa activa"
+      },
+      "situacion": {
+        "etapa_de_vida": "Estudiante universitaria en prácticas clínicas, empezando a generar ingresos propios",
+        "preocupaciones": "El examen de farmacología y estirar la beca hasta fin de mes",
+        "momento_del_mes": "Mitad de mes, plata ajustada",
+        "tiempo_y_paciencia": "Paciencia corta, no quiere que nada le quite tiempo de estudio"
+      },
+      "marca": {
+        "relacion": "cliente_con_queja_abierta",
+        "detalle": "Le llegó un yogurt vencido hace ocho días, le ofrecieron bonos de compensación por el chat y nunca se los acreditaron"
+      },
+      "canales": {
+        "whatsapp": "Grupo de estudio y chat con su mamá",
+        "instagram": "Sigue tutoriales de maquillaje de fantasía y memes de enfermería"
+      }
+    },
+    {
+      "nombre": "Andrés Felipe Casas",
+      "relato": "Andrés Felipe Casas tiene 35 años, vive solo en un apartamento del barrio Altos de Riomar en Barranquilla, es ingeniero de sistemas y trabaja remoto para una empresa de software de Estados Unidos, por lo que gana en dólares y no tiene afán de plata. Usa Rappi casi todos los días para pedir almuerzo y snacks porque odia cocinar, y es exigente con los tiempos de entrega porque su jornada laboral está marcada por reuniones cada hora. Lo que no esperaría nadie de él es que fue boxeador amateur en la universidad y todavía entrena en un gimnasio de barrio los sábados, muy distinto al perfil de oficina que proyecta. En los últimos cuatro meses le cobraron de más en al menos cinco pedidos distintos, siempre con la excusa de 'ajuste por demanda', y cuando reclamó por el chat, por correo y por Instagram nunca le dieron una explicación clara, solo respuestas automáticas. Se cansó, borró la app y ahora usa un competidor, aunque reconoce que la comida tarda más en llegar. Vive la segunda quincena sin afán porque su sueldo entra en dólares y eso le da margen, pero le molesta perder tiempo reclamando algo que considera que debería resolverse en minutos. Tiene poca paciencia para publicidad: si un anuncio no le resuelve algo concreto en los primeros segundos, lo salta sin pensarlo dos veces.",
+      "rasgos": {
+        "apertura": "medio",
+        "responsabilidad": "alto",
+        "extraversion": "bajo",
+        "amabilidad": "bajo",
+        "neuroticismo": "bajo"
+      },
+      "valores": [
+        "logro",
+        "poder",
+        "estimulacion"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive solo, soltero, su círculo son compañeros remotos y amigos del gimnasio",
+        "entorno": "Altos de Riomar, Barranquilla, estrato 5",
+        "cultura": "Generación millennial, costeño, sin práctica religiosa"
+      },
+      "situacion": {
+        "etapa_de_vida": "Profesional consolidado, enfocado en su carrera y su rutina de entrenamiento",
+        "preocupaciones": "Que su jornada no se interrumpa por trámites que considera innecesarios",
+        "momento_del_mes": "Segunda quincena, sin afán por ingresar en dólares",
+        "tiempo_y_paciencia": "Muy poca paciencia, salta la publicidad si no resuelve algo concreto en segundos"
+      },
+      "marca": {
+        "relacion": "excliente",
+        "detalle": "Le cobraron de más en cinco pedidos distintos con la excusa de 'ajuste por demanda' y nunca le dieron una explicación clara; borró la app"
+      },
+      "canales": {
+        "whatsapp": "Casi no lo usa salvo para coordinar el gimnasio",
+        "instagram": "Lo revisa en descansos entre reuniones, sigue cuentas de boxeo y tecnología"
+      }
+    },
+    {
+      "nombre": "Catalina Gómez",
+      "relato": "Catalina Gómez tiene 45 años, vive en el barrio Cabecera del Llano en Bucaramanga con su esposo, que es taxista, y su madre de 72 años que tiene problemas de movilidad. Catalina tiene una peluquería pequeña en el primer piso de su casa y atiende clientas desde las ocho de la mañana hasta las seis de la tarde, así que casi no sale a hacer mercado y pide por Rappi los insumos de la peluquería y la comida de la casa. Le importa mucho mantener la rutina familiar: almuerzo en la mesa todos juntos los domingos, aunque su madre ya casi no puede sentarse mucho tiempo. Lo curioso de Catalina es que, siendo tan metódica, sigue cuentas de tarot en Instagram y les cree más de lo que admite frente a sus clientas. Hace tres semanas pidió medicamentos y productos de aseo para su mamá y el pedido se quedó 'en camino' durante cuatro horas hasta que lo cancelaron solos sin avisarle; ya le habían cobrado. Escribió por WhatsApp Business de la app, por el chat y hasta dejó un comentario en una publicación de Instagram de Rappi, y nadie le respondió nunca. Sigue usando la aplicación porque no encuentra otra forma fácil de conseguir ciertos insumos de peluquería que solo venden en una tienda lejos de su casa. Está en plena quincena, con buen flujo de clientas, pero el episodio la tiene desconfiada y revisa cada pedido como si fuera a fallar.",
+      "rasgos": {
+        "apertura": "bajo",
+        "responsabilidad": "alto",
+        "extraversion": "alto",
+        "amabilidad": "alto",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "tradicion",
+        "seguridad",
+        "conformidad"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su esposo y su madre; sus clientas de la peluquería son su red social cercana",
+        "entorno": "Cabecera del Llano, Bucaramanga, estrato 3",
+        "cultura": "Generación X, santandereana, católica"
+      },
+      "situacion": {
+        "etapa_de_vida": "Dueña de negocio propio, cuidadora de su madre mayor",
+        "preocupaciones": "El cuidado de salud de su madre y que no le fallen los insumos del negocio",
+        "momento_del_mes": "Plena quincena, buen flujo de clientas",
+        "tiempo_y_paciencia": "Revisa cada pedido con desconfianza desde el incidente, paciencia media para publicidad"
+      },
+      "marca": {
+        "relacion": "cliente_con_queja_abierta",
+        "detalle": "Un pedido de medicamentos para su madre quedó 'en camino' cuatro horas y lo cancelaron sin avisarle, ya habiéndole cobrado, sin respuesta por ningún canal"
+      },
+      "canales": {
+        "whatsapp": "Lo usa para agendar citas de clientas y hablar con su esposo",
+        "instagram": "Promociona su peluquería y sigue cuentas de tarot"
+      }
+    },
+    {
+      "nombre": "Esteban Ríos",
+      "relato": "Esteban Ríos tiene 20 años, vive en el barrio Cuba de Pereira con sus tíos porque sus papás se fueron a trabajar a España hace dos años y todavía no ha podido reunirse con ellos. Trabaja como mesero en un restaurante de comida rápida los fines de semana y estudia técnico en gastronomía en las noches, soñando con poner su propio local de comida callejera algún día. Pide Rappi casi a diario porque entre el trabajo y el estudio no le queda tiempo de cocinar, y su plata la administra con una app de ahorro que le enseñó un profesor, algo que ninguno de sus amigos hace. Hace dos meses pidió una hamburguesa y le llegó con una ensalada vencida desde el día anterior; cuando reclamó, el domiciliario le dijo que 'eso no era su problema' y el chat de soporte lo dejó esperando sin respuesta durante una semana. Se cansó y ahora pide directo a los restaurantes por WhatsApp cuando puede, aunque le toque pagar el domicilio más caro. Está en fin de quincena, con la plata ajustada porque acaba de comprar uniformes para el curso, y le pesa no haber podido viajar a ver a sus papás este año. Tiene poca paciencia para publicidad en general, pero si el anuncio tiene humor o algo inesperado se queda mirando hasta el final antes de decidir si le cree.",
+      "rasgos": {
+        "apertura": "alto",
+        "responsabilidad": "medio",
+        "extraversion": "alto",
+        "amabilidad": "medio",
+        "neuroticismo": "alto"
+      },
+      "valores": [
+        "estimulacion",
+        "hedonismo",
+        "autodireccion"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con sus tíos; habla por videollamada con sus papás en España cada fin de semana",
+        "entorno": "Barrio Cuba, Pereira, estrato 2",
+        "cultura": "Generación Z, eje cafetero, sin práctica religiosa"
+      },
+      "situacion": {
+        "etapa_de_vida": "Joven trabajador y estudiante, construyendo independencia lejos de sus padres",
+        "preocupaciones": "No haber podido viajar a ver a sus papás y la plata ajustada por los uniformes del curso",
+        "momento_del_mes": "Fin de quincena, plata apretada",
+        "tiempo_y_paciencia": "Poca paciencia, pero se queda mirando si el anuncio tiene humor o sorpresa"
+      },
+      "marca": {
+        "relacion": "excliente",
+        "detalle": "Le llegó una ensalada vencida junto a su pedido, el domiciliario le dijo que no era su problema y el chat de soporte lo dejó sin respuesta una semana; ahora pide directo a los restaurantes"
+      },
+      "canales": {
+        "whatsapp": "Pide comida directo a restaurantes y habla con sus papás por videollamada",
+        "instagram": "Lo revisa constantemente, sigue cuentas de cocina y humor"
+      }
+    }
+  ],
+  "avisos": []
+}

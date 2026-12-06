@@ -1,0 +1,25 @@
+{
+  "casos": [
+    {
+      "id": "mamas-medellin-frisby",
+      "publico": "mamás de estrato 3 en Medellín que compran por WhatsApp",
+      "marca": "Frisby",
+      "n": 6,
+      "relacion_marca": null
+    },
+    {
+      "id": "duenos-comida-cali",
+      "publico": "dueños de pequeños negocios de comida en Cali que reciben sus pedidos por WhatsApp",
+      "marca": null,
+      "n": 6,
+      "relacion_marca": null
+    },
+    {
+      "id": "hombres-barranquilla-bancolombia",
+      "publico": "hombres de 45 a 60 años en Barranquilla que se mantienen informados por Facebook",
+      "marca": "Bancolombia",
+      "n": 6,
+      "relacion_marca": "casi todos son clientes hace años; unos pocos tienen quejas por cobros y alguno se cambió de banco"
+    }
+  ]
+}

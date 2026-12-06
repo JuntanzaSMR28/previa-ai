@@ -1,0 +1,36 @@
+{
+  "marca": "Brasa Aburrá",
+  "ciudad": "Medellín",
+  "fecha_sondeo": "2026-10-15T12:00:00",
+  "vigente_hasta": "2030-10-22T12:00:00",
+  "reconocimiento": "alto",
+  "temperatura": "friccion_latente",
+  "dolores_recurrentes": [
+    "Quejas reiteradas en TikTok y X por demoras de más de 1 hora en domicilios en días de lluvia",
+    "Percepción de alza reciente en precios de combos familiares",
+    "Falta de respuesta y lentitud en reembolsos por pedidos incompletos"
+  ],
+  "virtudes_reconocidas": [
+    "Sabor tradicional del pollo asado y papas criollas elogiado por clientes antiguos",
+    "Buena atención y porciones generosas cuando se consume en mesas del local"
+  ],
+  "menciones_clave": [
+    {
+      "plataforma": "tiktok",
+      "resumen": "Video viral mostrando pedido de Brasa Aburrá que llegó frío tras 90 minutos de espera en El Poblado.",
+      "sentimiento": "negativo"
+    },
+    {
+      "plataforma": "twitter",
+      "resumen": "Hilo con quejas sobre cobros duplicados en la pasarela de WhatsApp sin solución oportuna.",
+      "sentimiento": "negativo"
+    },
+    {
+      "plataforma": "google_reviews",
+      "resumen": "Reseña de 5 estrellas destacando el sazón y las arepas de queso cuando se recoge en el punto de venta.",
+      "sentimiento": "positivo"
+    }
+  ],
+  "resumen_ejecutivo": "Marca con alto arraigo tradicional en el Valle de Aburrá y lealtad por sabor, pero con fricción creciente en canales digitales por tiempos de entrega y soporte post-venta.",
+  "origen": "muestra_demo"
+}

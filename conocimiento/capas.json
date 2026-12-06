@@ -1,0 +1,61 @@
+{
+  "rasgos": {
+    "niveles": ["bajo", "medio", "alto"],
+    "dimensiones": {
+      "apertura": "Curiosidad por lo nuevo frente a apego a lo conocido",
+      "responsabilidad": "Orden, planificación y constancia",
+      "extraversion": "Energía que saca de estar con otros",
+      "amabilidad": "Tendencia a confiar, ceder y cuidar la armonía",
+      "neuroticismo": "Qué tan fácil se preocupa, se molesta o se angustia"
+    }
+  },
+  "valores": {
+    "minimo": 2,
+    "maximo": 3,
+    "opciones": {
+      "autodireccion": "Decidir por su cuenta, explorar, ser independiente",
+      "estimulacion": "Buscar novedad, emoción y cambio",
+      "hedonismo": "Disfrutar, darse gustos, pasarla bien",
+      "logro": "Sentirse competente y reconocido por lo que consigue",
+      "poder": "Estatus, control, que los demás la respeten",
+      "seguridad": "Estabilidad, orden, protección de los suyos",
+      "conformidad": "Cumplir normas y no incomodar a nadie",
+      "tradicion": "Respeto por la costumbre, la familia y la fe",
+      "benevolencia": "Cuidar a los cercanos y ayudar",
+      "universalismo": "Justicia, igualdad y cuidado de todos y del entorno"
+    }
+  },
+  "contexto": {
+    "campos": {
+      "circulo_cercano": "Familia, amigos y trabajo: con quién vive, con quién habla, quién opina en sus decisiones",
+      "entorno": "Ciudad, barrio y estrato",
+      "cultura": "Región, generación y religión si aplica"
+    }
+  },
+  "situacion": {
+    "campos": {
+      "etapa_de_vida": "En qué momento de su vida está",
+      "preocupaciones": "Qué le pesa hoy",
+      "momento_del_mes": "Cómo está de plata y de ánimo en el mes (quincena, fin de mes, etc.)",
+      "tiempo_y_paciencia": "Cuánto tiempo y paciencia tiene para una pieza de marketing"
+    }
+  },
+  "relacion_marca": {
+    "opciones": {
+      "nueva": "Acaba de enterarse de la marca, sin historia con ella",
+      "cliente_contento": "Compra y está satisfecha",
+      "cliente_con_queja_abierta": "Compra o compró y tiene un reclamo sin resolver",
+      "excliente": "Dejó de comprar, con una razón concreta",
+      "nunca_la_ha_oido": "No conoce la marca"
+    }
+  },
+  "canales": {
+    "opciones": {
+      "whatsapp": "Mensajes y grupos de WhatsApp",
+      "instagram": "Feed, historias y reels de Instagram",
+      "facebook": "Facebook y sus grupos",
+      "linkedin": "LinkedIn",
+      "email": "Correo electrónico"
+    }
+  }
+}

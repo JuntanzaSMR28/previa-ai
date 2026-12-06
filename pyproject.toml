@@ -1,0 +1,17 @@
+[project]
+name = "previa-ai"
+version = "1.1.0"
+description = "Simulador de grupos focales sintéticos para pre-validar campañas de marketing antes de invertir en pauta."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=2.24,<3",
+    "python-dotenv>=1.2,<2",
+]
+
+[project.urls]
+Repository = "https://github.com/JuntanzaSMR28/previa-ai"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

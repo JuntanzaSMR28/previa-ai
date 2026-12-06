@@ -1,0 +1,36 @@
+{
+  "casos": [
+    {
+      "id": "queja-contra-fan-promo",
+      "nota": "Criterio 5. La misma promoción frente a clientes contentos y clientes con una queja abierta: no deberían terminar igual. Los lados salen de la relación con la marca guardada en cada persona, no de lo que hicieron en la simulación. El grupo se generó una vez con `publico`, `marca` y `relacion_marca` y quedó fijo en casos/grupos/; los dos casos comparten grupo.",
+      "publico": "clientes de Frisby en Medellín que hacen sus pedidos por WhatsApp",
+      "marca": "Frisby",
+      "n": 6,
+      "relacion_marca": "tres son clientes contentos de hace años y tres tienen una queja abierta, sin resolver, porque un pedido les llegó frío, incompleto o tarde",
+      "grupo": "clientes-frisby-mixtos",
+      "canal": "whatsapp",
+      "pieza": "¡Hola! Esta semana en Frisby: combo familiar 2x1 en pollo asado con papas y ensalada. Pídelo por este WhatsApp y te lo llevamos a la casa. Solo hasta el domingo. ¡Aprovecha!",
+      "visual": null,
+      "lados": {
+        "a": ["cliente_contento"],
+        "b": ["cliente_con_queja_abierta"]
+      }
+    },
+    {
+      "id": "queja-contra-fan-garantia",
+      "nota": "Criterio 5. Una promesa de calidad que toca justo lo que reclaman unos y no preocupa a los otros. Mismo grupo fijo y mismos lados que el caso anterior.",
+      "publico": "clientes de Frisby en Medellín que hacen sus pedidos por WhatsApp",
+      "marca": "Frisby",
+      "n": 6,
+      "relacion_marca": "tres son clientes contentos de hace años y tres tienen una queja abierta, sin resolver, porque un pedido les llegó frío, incompleto o tarde",
+      "grupo": "clientes-frisby-mixtos",
+      "canal": "whatsapp",
+      "pieza": "Frisby: tu pedido caliente y completo, o te lo reponemos gratis. Escríbenos por este WhatsApp y te lo llevamos hoy mismo.",
+      "visual": null,
+      "lados": {
+        "a": ["cliente_contento"],
+        "b": ["cliente_con_queja_abierta"]
+      }
+    }
+  ]
+}

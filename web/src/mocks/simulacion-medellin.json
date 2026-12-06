@@ -1,0 +1,430 @@
+{
+  "ok": true,
+  "simulacion": {
+    "id": "20261003-101512-medellin-domicilios",
+    "fecha": "2026-10-03T10:15:12",
+    "grupo": "medellin-domicilios",
+    "marca": "Brasa Aburrá",
+    "pieza": {
+      "texto": "¡Hola, vecino! 🔥 Esta semana en Brasa Aburrá: pollo asado entero + papas + 4 arepas + gaseosa 1.5 L por solo $39.900 (antes $52.900).\n\nEscríbenos por aquí y te lo llevamos en 40 minutos o el domicilio es gratis 🛵\n\nVálido hasta el domingo o hasta agotar existencias. Responde POLLO y te tomamos el pedido 🍗",
+      "canal": "whatsapp",
+      "visual": "Foto de un pollo asado dorado sobre una tabla de madera, con papas y arepas al lado y el precio en letras amarillas grandes",
+      "formato": "directo_outbound",
+      "es_pauta": true
+    },
+    "prelectura": {
+      "referencias": [],
+      "promete": "Un combo de pollo asado entero con papas, arepas y gaseosa a $39.900, entregado en 40 minutos o con el domicilio gratis",
+      "pide": "Que respondan POLLO por este chat para hacer el pedido antes del domingo",
+      "tono": "Comercial y cercano, de vecino, con urgencia por la fecha y las existencias",
+      "dudas": [
+        "Si quien recibe el mensaje le dio su número a la marca para recibir ofertas",
+        "Si el domicilio gratis se aplica solo cuando el pedido pasa de 40 minutos o hay que reclamarlo"
+      ]
+    },
+    "reacciones": [
+      {
+        "persona": "Luz Marina",
+        "exposicion": "Me llegó al chat de Brasa Aburrá a las siete de la mañana, cuando iba en el metro de vuelta del turno.",
+        "se_detuvo": true,
+        "por_que": "Me detuve porque es el pollo de la quincena y justo hoy me pagaron; además ese número ya lo tengo guardado.",
+        "lectura": {
+          "bueno_o_malo": "Bueno: por lo que pago normalmente por el pollo solo, aquí me viene con papas, arepas y gaseosa para los tres.",
+          "le_cree": "Les creo, porque ya me cumplieron cuando el pollo llegó frío y me lo cambiaron sin pelear.",
+          "la_entienden": "Sí, me hablan como a una vecina y no me hacen sentir que tengo que comprar porque sí.",
+          "decide_con_calma": "Lo de «hasta agotar existencias» me apura un poquito, pero como igual iba a pedir, no me siento acorralada.",
+          "encaja_con_lo_que_valora": "Encaja: es mi manera de consentir a Samuel y a Yuliana sin salirme de lo que tengo separado.",
+          "le_gusta_como_se_ve_y_suena": "Me gusta que sea corto y que la foto se vea como el pollo que de verdad llega; lo de «vecino» me sacó una sonrisa.",
+          "que_dirian_los_suyos": "Samuel brincaría de la dicha y Gloria me preguntaría si todavía está la promoción para pedir ella también.",
+          "que_trae_con_la_marca": "Dos años pidiéndoles cada quincena y una vez que fallaron respondieron bien; con eso me ganaron."
+        },
+        "consecuencia": "actua",
+        "testimonio": "Apenas me llegó les escribí POLLO, porque era quincena y ese es nuestro plan con Samuel. Ya me han cumplido otras veces, entonces ni lo pensé. Hasta le reenvié el mensaje a mi hermana."
+      },
+      {
+        "persona": "Julián",
+        "exposicion": "Me apareció en el chat de Brasa Aburrá a media mañana, justo debajo de mis tres mensajes pidiendo el reembolso.",
+        "se_detuvo": true,
+        "por_que": "Me detuve porque vi el nombre y pensé que por fin me estaban respondiendo lo de la plata; era una promoción.",
+        "lectura": {
+          "bueno_o_malo": "Malo: me recuerda que me deben 45.000 pesos y que para venderme sí tienen tiempo.",
+          "le_cree": "No le creo lo de los 40 minutos o el domicilio gratis; si en tres semanas no han podido devolverme una plata, menos van a cumplir eso.",
+          "la_entienden": "Siento que me tratan como un número en una lista: me escriben como si yo fuera un cliente feliz.",
+          "decide_con_calma": "No hay nada que decidir: con el reclamo abierto no les compro, por buena que sea la promoción.",
+          "encaja_con_lo_que_valora": "Para mí lo justo es arreglar primero lo que uno debe y después ofrecer; esto va al revés.",
+          "le_gusta_como_se_ve_y_suena": "El «vecino» y los emojis me sonaron a burla en este momento; la foto está bien, pero me da igual.",
+          "que_dirian_los_suyos": "Manuela me diría que no me enoje, pero los del edificio querrían saber, porque varios piden ahí.",
+          "que_trae_con_la_marca": "Un cobro doble sin devolver y tres mensajes con «ya lo revisamos»; eso pesa más que cualquier combo."
+        },
+        "consecuencia": "reclama",
+        "testimonio": "Me escribieron a ofrecerme pollo debajo de mis tres mensajes pidiendo que me devuelvan la plata. Les respondí ahí mismo y lo conté en el grupo del edificio, porque varios vecinos les piden. Primero que me paguen y después hablamos de promociones."
+      },
+      {
+        "persona": "Dora",
+        "exposicion": "Me llegó por la tarde de un número que no tengo guardado, mientras veía la novela con Mimí.",
+        "se_detuvo": true,
+        "por_que": "Me detuve porque me asusté: un número desconocido que me dice «vecino» y me pide que responda, igualito al mensaje con el que casi me roban.",
+        "lectura": {
+          "bueno_o_malo": "Puede que el precio sea bueno, pero para mí es malo recibir esto sin haber dado mi número.",
+          "le_cree": "No sé si es real; ¿de dónde sacaron mi número si yo nunca les he comprado?",
+          "la_entienden": "No me conocen: me dicen vecina y yo no sé ni dónde quedan.",
+          "decide_con_calma": "Me siento apurada con eso de «hasta el domingo» y «hasta agotar existencias»; así empiezan las estafas.",
+          "encaja_con_lo_que_valora": "Yo le compro a la gente que conozco, al asadero de la esquina; esto no va con mi forma de hacer las cosas.",
+          "le_gusta_como_se_ve_y_suena": "La foto se ve rica, eso sí, pero tanto dibujito y tanto afán me dan desconfianza.",
+          "que_dirian_los_suyos": "Andrés me diría que no responda nada y que bloquee el número; ya me lo ha dicho mil veces.",
+          "que_trae_con_la_marca": "Nada, nunca había oído de ellos; por eso mismo no sé si existen."
+        },
+        "consecuencia": "desconfia",
+        "testimonio": "Me llegó de un número que no conozco, diciéndome vecino, y me acordé de cuando casi me roban. No respondí nada y esta noche le pregunto a Andrés si eso es de verdad. El pollo se veía rico, pero yo no le compro a quien no conozco."
+      },
+      {
+        "persona": "Yeison",
+        "exposicion": "Me llegó un miércoles al mediodía, cuando no tenía datos y el celular estaba lleno de chats sin leer.",
+        "se_detuvo": false,
+        "por_que": "Ni lo abrí: estaba sin datos, ensayando con la batucada, y ese número quedó enterrado entre los más de trescientos mensajes que tengo sin leer.",
+        "lectura": {},
+        "consecuencia": "ni_lo_vio",
+        "testimonio": "Ese día andaba sin datos y me la pasé ensayando con el parche. Cuando me conecté en la casa solo abrí lo de mi mamá y lo de la batucada. Si me llegó algo de pollo, se me perdió entre todo lo que tengo sin leer."
+      },
+      {
+        "persona": "Sandra",
+        "exposicion": "Me llegó el jueves a la hora del almuerzo, mientras revisaba la hoja de cálculo de la quincena.",
+        "se_detuvo": true,
+        "por_que": "Me detuve porque mañana es viernes de pollo y el precio me hizo sacar la calculadora: eran los de antes, los que sabían mejor.",
+        "lectura": {
+          "bueno_o_malo": "Bueno: por $39.900 me sale más barato que el asadero de Belén al que me cambié, y alcanza para los cuatro.",
+          "le_cree": "Le creo el precio porque está clarito; lo de los 40 minutos ya veremos, Belén no está tan lejos.",
+          "la_entienden": "Me siento bien tratada, como si se acordaran de que uno los dejó por el precio y vinieran a arreglarlo.",
+          "decide_con_calma": "Tengo hasta el domingo y me sobra: el viernes es mañana y ya sé lo que voy a pedir.",
+          "encaja_con_lo_que_valora": "Encaja con cuidar la plata sin quitarles a los niños el viernes de pollo, que para mí es sagrado.",
+          "le_gusta_como_se_ve_y_suena": "Me gusta que el precio esté de primero y que digan qué trae; la foto se ve como el pollo de antes.",
+          "que_dirian_los_suyos": "Héctor diría que por fin volvemos al bueno, y Patricia me pediría que le pasara el mensaje.",
+          "que_trae_con_la_marca": "Años de pedirles cada viernes; los dejé solo por el precio, no porque me fallaran."
+        },
+        "consecuencia": "actua",
+        "testimonio": "Hice la cuenta y me sale más barato que el asadero al que me cambié, entonces mañana pedimos de allá otra vez. Yo los dejé por el precio, no porque fueran malos. Ya le reenvié el mensaje a mi cuñada al chat de ofertas."
+      },
+      {
+        "persona": "Paula",
+        "exposicion": "Me llegó en la pausa activa de la tarde, entre dos llamadas del trabajo.",
+        "se_detuvo": true,
+        "por_que": "Me detuve porque me molestó que me escribiera una marca a la que nunca le di permiso; eso lo noto de una.",
+        "lectura": {
+          "bueno_o_malo": "El precio no está mal, pero no me sirve que me llenen el WhatsApp de publicidad que no pedí.",
+          "le_cree": "Lo de los 40 minutos o gratis hasta Niquía no se lo creo; atiendo reclamos todo el día y sé cómo terminan esas promesas.",
+          "la_entienden": "No me entienden: mi WhatsApp es para el colegio de Martín, mi mamá y el trabajo, no para ofertas.",
+          "decide_con_calma": "Me siento presionada con lo de responder ya y «hasta agotar existencias»; es la manera de apurar a la gente.",
+          "encaja_con_lo_que_valora": "No encaja: me gusta decidir yo a quién le compro, y esto llegó sin preguntarme.",
+          "le_gusta_como_se_ve_y_suena": "La foto está bonita, pero tanto emoji y tanta urgencia se sienten como de cadena.",
+          "que_dirian_los_suyos": "Carolina se reiría y me diría que ella también los bloqueó; mi mamá ni se enteraría.",
+          "que_trae_con_la_marca": "Una sola vez que pedí en la casa de una amiga; nada que me haga quererlos, y ahora esto."
+        },
+        "consecuencia": "se_va_callado",
+        "testimonio": "Yo nunca les di permiso para escribirme, así que bloqueé el número sin contestar. Les pedí una sola vez, en la casa de Carolina, y ahora me llenan el chat. No les voy a hacer escándalo, pero tampoco me vuelven a ver."
+      }
+    ],
+    "fallas": {},
+    "costo": {
+      "llamadas": 8,
+      "tokens_entrada": 48712,
+      "tokens_salida": 11204,
+      "usd": 0.1912
+    },
+    "segundos": 76.8,
+    "sintesis": {
+      "texto": "Las dos que respondieron ya le tenían cariño a la marca, y el precio les cuadró con la quincena y el viernes de pollo. Luz Marina lo resumió así: “Ya me han cumplido otras veces, entonces ni lo pensé.” Tres de las seis se quedaron con fricción, y no fue por el precio sino por cómo les llegó el mensaje. Una se asustó con un número desconocido que le decía vecino, y otra bloqueó en silencio porque nunca dio permiso. Julián, que espera un reembolso, lo contó en el grupo de su edificio: “Primero que me paguen y después hablamos de promociones.” La sexta ni lo abrió, perdido entre cientos de chats sin leer.\n\nLa pieza funciona con quien ya les compra, pero a quien no los conoce le suena a estafa. Yo empezaría el mensaje diciendo por qué le escriben a esa persona y cómo dejar de recibirlos. Y antes de mandarla revisaría la lista: escribirle con una oferta a alguien con un reclamo abierto convierte el combo en una queja pública.",
+      "avisos": [],
+      "intentos": 1
+    }
+  },
+  "grupo": {
+    "nombre": "medellin-domicilios",
+    "publico": "Hogares del Valle de Aburrá que piden domicilios de comida por WhatsApp",
+    "marca": "Brasa Aburrá",
+    "personas": [
+      {
+        "nombre": "Luz Marina",
+        "edad": 52,
+        "ciudad": "Medellín",
+        "barrio": "Manrique",
+        "relato": "Luz Marina tiene 52 años y lleva veintiuno trabajando como auxiliar de enfermería en una clínica del centro, casi siempre en el turno de la noche. Vive en Manrique Oriental, en el segundo piso de la casa que levantó con su exesposo antes de separarse, con su hija Yuliana y su nieto Samuel, de siete años. Yuliana estudia regencia de farmacia y trabaja en una droguería, así que Luz Marina organiza su sueño para recoger a Samuel en el colegio y dejarle el almuerzo hecho. Su familia llegó de Yarumal cuando ella era niña y conserva la costumbre de rezar el rosario los jueves con su hermana Gloria, aunque le encanta el reguetón viejo y lo pone a todo volumen mientras plancha. Lleva las cuentas en un cuaderno de resortes: los servicios, el mercado, la cuota de la moto de Yuliana. La quincena es su pequeño premio: ese día no cocina y pide pollo asado para los tres, una costumbre que ya es casi sagrada para Samuel. Desconfía de las ofertas que llegan de números raros, porque a una compañera le vaciaron la cuenta con un enlace falso, pero con los negocios que ya conoce es leal y paciente. Cuando algo le sale bien, lo recomienda en el grupo de la parroquia sin que se lo pidan.",
+        "rasgos": {
+          "apertura": "medio",
+          "responsabilidad": "alto",
+          "extraversion": "alto",
+          "amabilidad": "alto",
+          "neuroticismo": "medio"
+        },
+        "valores": [
+          "benevolencia",
+          "seguridad"
+        ],
+        "contexto": {
+          "circulo_cercano": "Vive con su hija Yuliana y su nieto Samuel, de 7 años; las decisiones de plata las habla con su hermana Gloria, que vive dos cuadras abajo",
+          "entorno": "Manrique Oriental, Medellín, estrato 2",
+          "cultura": "Paisa de familia campesina que llegó de Yarumal, católica practicante"
+        },
+        "situacion": {
+          "etapa_de_vida": "Abuela que ayuda a criar a su nieto mientras sigue trabajando de noche",
+          "preocupaciones": "Que le alcance la pensión cuando se retire y que Samuel no pase las tardes solo",
+          "momento_del_mes": "Le acaban de pagar la quincena y ya tiene separada la plata de los servicios",
+          "tiempo_y_paciencia": "Revisa WhatsApp en los descansos del turno y al llegar a la casa; si es de comida o del colegio de Samuel, lo lee con calma"
+        },
+        "marca": {
+          "relacion": "cliente_contento",
+          "detalle": "Pide Brasa Aburrá cada quincena desde hace dos años; una vez le llegó el pollo frío y se lo cambiaron sin discutir, y desde ahí les tiene confianza"
+        },
+        "canales": {
+          "whatsapp": "Todo el día: grupos de la familia, del colegio de Samuel y de la parroquia; ahí guarda los números de los domicilios",
+          "facebook": "Ve videos de recetas y noticias del barrio en las noches"
+        }
+      },
+      {
+        "nombre": "Julián",
+        "edad": 29,
+        "ciudad": "Medellín",
+        "barrio": "Laureles",
+        "relato": "Julián tiene 29 años y es desarrollador de software para una empresa de Texas que le paga en dólares, así que trabaja desde su apartamento en Laureles con horario gringo y almuerza a las tres de la tarde. Vive solo con Tango, un perro criollo que adoptó en pandemia, y los martes y jueves juega ultimate en el estadio con un grupo de amigos que se toma muy en serio los torneos. Creció en Rionegro, hijo de una profesora y un mecánico, y fue el primero de la familia en salir del país, aunque volvió porque extrañaba la comida de su mamá. Es ordenado con la plata pero detesta sentir que lo tumban: guarda los comprobantes de todo y sabe de memoria cómo poner una queja ante la Superintendencia. Pide domicilios tres o cuatro veces por semana porque cocinar le aburre, y tiene una lista mental de negocios que le fallaron. En el edificio es el que organiza la vaca para arreglar el citófono y el que contesta en el grupo cuando alguien pregunta por un técnico confiable. Su novia, Manuela, le dice que es demasiado intenso con las empresas, y él responde que alguien tiene que serlo. Últimamente anda pendiente del dólar, porque cada vez que baja siente que le recortan el sueldo sin avisar.",
+        "rasgos": {
+          "apertura": "alto",
+          "responsabilidad": "medio",
+          "extraversion": "medio",
+          "amabilidad": "bajo",
+          "neuroticismo": "alto"
+        },
+        "valores": [
+          "logro",
+          "universalismo"
+        ],
+        "contexto": {
+          "circulo_cercano": "Vive solo con su perro Tango; habla a diario con dos amigos del equipo de ultimate, con su novia Manuela y con su mamá, que vive en Rionegro",
+          "entorno": "Laureles, Medellín, estrato 4",
+          "cultura": "Millennial paisa, criado en un hogar católico pero sin práctica religiosa"
+        },
+        "situacion": {
+          "etapa_de_vida": "Soltero en su tercer año de trabajo remoto, pensando en irse a vivir con su novia",
+          "preocupaciones": "Que el dólar baje y le reduzca el sueldo, y que las empresas no respondan cuando fallan",
+          "momento_del_mes": "Mitad de mes, tranquilo de plata pero con el arriendo y el viaje de diciembre en la cabeza",
+          "tiempo_y_paciencia": "Poca paciencia con los mensajes de marcas en WhatsApp; los lee rápido entre reuniones y responde si algo le molesta"
+        },
+        "marca": {
+          "relacion": "cliente_con_queja_abierta",
+          "detalle": "Hace tres semanas pidió dos combos, le llegó uno y le cobraron los dos; escribió tres veces pidiendo el reembolso de $45.000 y solo le respondieron «ya lo revisamos»"
+        },
+        "canales": {
+          "whatsapp": "Trabajo, el grupo del edificio y el de ultimate; tiene silenciados los chats de marcas, pero los abre cuando ve el nombre",
+          "instagram": "Publica historias de sus partidos y a veces quejas etiquetando a las marcas"
+        }
+      },
+      {
+        "nombre": "Dora",
+        "edad": 67,
+        "ciudad": "Envigado",
+        "barrio": "La Magnolia",
+        "relato": "Dora tiene 67 años y fue profesora de química en un colegio público de Envigado durante treinta y dos años, una disciplina que todavía se le nota en cómo organiza la nevera por fechas. Enviudó hace cuatro años y desde entonces vive sola en la casa de La Magnolia donde crió a su único hijo, Andrés, que ahora vive en Sabaneta con su esposa y la llama todas las noches a las ocho. La acompaña Mimí, una gata gris que se adueñó del sofá. Va a misa los domingos en Santa Gertrudis y los martes hace taichí en el parque con un grupo de señoras que la convencieron de salir después del luto. Aprendió a usar el celular ya pensionada y le tiene respeto: el año pasado casi le roban los ahorros con un mensaje que parecía de su banco, y solo se salvó porque llamó a Andrés antes de dar la clave. Desde entonces no abre enlaces, no responde a números desconocidos y le pide a su hijo que revise cualquier cosa rara. Compra el pollo en el asadero de la esquina, donde le guardan las alas que le gustan. Está pendiente de unos exámenes del corazón y prefiere no cargar con sustos que no necesita.",
+        "rasgos": {
+          "apertura": "bajo",
+          "responsabilidad": "alto",
+          "extraversion": "bajo",
+          "amabilidad": "medio",
+          "neuroticismo": "alto"
+        },
+        "valores": [
+          "seguridad",
+          "tradicion"
+        ],
+        "contexto": {
+          "circulo_cercano": "Viuda, vive sola con su gata Mimí; su hijo Andrés vive en Sabaneta, la llama todas las noches y su opinión es la que más pesa",
+          "entorno": "La Magnolia, Envigado, estrato 4",
+          "cultura": "Envigadeña de toda la vida, católica de misa dominical, de la generación que aprendió a usar celular ya mayor"
+        },
+        "situacion": {
+          "etapa_de_vida": "Pensionada hace siete años, viviendo sola desde que enviudó",
+          "preocupaciones": "Que la estafen por el celular y unos exámenes del corazón que tiene pendientes",
+          "momento_del_mes": "La pensión le llega a fin de mes; a estas alturas cuida cada peso",
+          "tiempo_y_paciencia": "Tiene tiempo de sobra, pero los mensajes de números que no conoce la angustian y los lee con lupa"
+        },
+        "marca": {
+          "relacion": "nunca_la_ha_oido",
+          "detalle": "Nunca ha pedido a Brasa Aburrá ni recuerda haberles dado su número; cuando quiere pollo lo compra en el asadero de la esquina, donde la llaman por su nombre"
+        },
+        "canales": {
+          "whatsapp": "Habla con su hijo, con las amigas del grupo de oración y con la droguería; le cuesta distinguir los mensajes falsos",
+          "facebook": "Ve las noticias de Envigado y las publicaciones de la parroquia"
+        }
+      },
+      {
+        "nombre": "Yeison",
+        "edad": 19,
+        "ciudad": "Itagüí",
+        "barrio": "Santa María",
+        "relato": "Yeison tiene 19 años y estudia un técnico en mecatrónica en el SENA de Itagüí, en las mañanas, mientras los fines de semana trabaja en un lavadero de carros sobre la autopista. Vive en Santa María con su mamá, operaria de una fábrica de confecciones, y sus dos hermanas menores, a las que recoge del colegio cuando su mamá hace turno doble. Toca el repique en una batucada del barrio que ensaya los miércoles en la cancha, y ese parche es su mundo: con ellos sueña con ir a un festival en Bogotá el próximo año. Le pagan los domingos en efectivo y para el miércoles ya se lo gastó en recargas, salchipapas con los amigos y la cuota de unos audífonos que está pagando por partes. Su plan de datos es limitado, así que pasa media semana conectado solo cuando hay wifi en el SENA o en la casa. No le gusta que le digan qué hacer: aprendió a arreglar motos viendo videos y presume de ello. Desarma cualquier aparato que se dañe en la casa, aunque no siempre lo vuelve a armar. Tiene el celular lleno de grupos silenciados y más de trescientos mensajes sin leer, y solo contesta rápido a su mamá y a los de la batucada.",
+        "rasgos": {
+          "apertura": "alto",
+          "responsabilidad": "bajo",
+          "extraversion": "alto",
+          "amabilidad": "medio",
+          "neuroticismo": "bajo"
+        },
+        "valores": [
+          "estimulacion",
+          "hedonismo"
+        ],
+        "contexto": {
+          "circulo_cercano": "Vive con su mamá, operaria de confecciones, y sus dos hermanas menores; con quien más habla es con el parche de la batucada",
+          "entorno": "Santa María, Itagüí, estrato 2",
+          "cultura": "Joven del sur del Valle de Aburrá, generación Z, sin práctica religiosa aunque acompaña a su mamá en Semana Santa"
+        },
+        "situacion": {
+          "etapa_de_vida": "Estudiante de un técnico, con su primer trabajo de fin de semana",
+          "preocupaciones": "Pasar el módulo de electrónica y juntar para los audífonos y el viaje al festival",
+          "momento_del_mes": "Le pagan los domingos; a mitad de semana anda sin plata y sin datos",
+          "tiempo_y_paciencia": "Cero paciencia para mensajes largos; solo abre los chats de su mamá y de su parche"
+        },
+        "marca": {
+          "relacion": "nueva",
+          "detalle": "Su mamá pidió una vez a Brasa Aburrá para el cumpleaños de una de las niñas y dio el número de él para el domicilio; así quedó en la lista sin saberlo"
+        },
+        "canales": {
+          "whatsapp": "Para el parche y su mamá; tiene más de trescientos mensajes sin leer y silenciados los grupos que no le interesan",
+          "instagram": "Reels de motos y de batucadas casi toda la noche"
+        }
+      },
+      {
+        "nombre": "Sandra",
+        "edad": 41,
+        "ciudad": "Medellín",
+        "barrio": "Belén",
+        "relato": "Sandra tiene 41 años y es contadora en una ferretería grande de Guayabal, donde la respetan porque nunca le ha cuadrado mal un cierre. Vive en Belén La Palma con Héctor, su esposo, que maneja taxi de noche, y sus hijos Valentina, de 14, y Tomás, de 10. Terminaron de pagar la casa el año pasado y ella lo celebró como un grado: es el logro del que más habla. Todo lo de la familia pasa por una hoja de cálculo que actualiza cada quincena, con una columna de gustos que defiende con la misma seriedad que la del colegio. Los viernes son noche de pollo desde que los niños eran pequeños, y es el único rato de la semana en que Héctor cena con ellos antes de salir a trabajar. Durante años pidió a Brasa Aburrá, pero cuando subieron el combo se cambió a un asadero de Belén más barato; todavía dice que el de antes sabía mejor. Con su cuñada Patricia tiene un chat que se llama «Ofertas» donde se mandan descuentos de mercado y de domicilios. En el trabajo la buscan para todo, y aunque se queja de que la cargan, en el fondo le gusta sentirse indispensable. Corre los domingos en el cerro Nutibara para despejar la cabeza.",
+        "rasgos": {
+          "apertura": "medio",
+          "responsabilidad": "alto",
+          "extraversion": "medio",
+          "amabilidad": "alto",
+          "neuroticismo": "bajo"
+        },
+        "valores": [
+          "logro",
+          "benevolencia"
+        ],
+        "contexto": {
+          "circulo_cercano": "Casada con Héctor, taxista; tiene dos hijos, Valentina de 14 y Tomás de 10; con su cuñada Patricia se pasan ofertas por WhatsApp",
+          "entorno": "Belén La Palma, Medellín, estrato 3",
+          "cultura": "Paisa de Belén de toda la vida, católica más de bautizos y primeras comuniones que de misa"
+        },
+        "situacion": {
+          "etapa_de_vida": "Mamá de dos hijos en el colegio, con trabajo estable y la casa recién pagada",
+          "preocupaciones": "Que no alcance para el colegio de Valentina el próximo año y que Héctor trabaje demasiadas horas",
+          "momento_del_mes": "Recién pagada la quincena, con el presupuesto del mes ya repartido en su hoja de cálculo",
+          "tiempo_y_paciencia": "Lee las ofertas con la calculadora en la mano a la hora del almuerzo; si la cuenta le da, decide rápido"
+        },
+        "marca": {
+          "relacion": "excliente",
+          "detalle": "Les pedía todos los viernes hasta que hace un año subieron el precio del combo y se pasó a un asadero de Belén más barato, aunque reconoce que el pollo de Brasa Aburrá era mejor"
+        },
+        "canales": {
+          "whatsapp": "Trabajo, el grupo de padres del colegio y el chat de ofertas con su cuñada; responde rápido",
+          "facebook": "Grupos de compra y venta de Belén y recetas"
+        }
+      },
+      {
+        "nombre": "Paula",
+        "edad": 34,
+        "ciudad": "Bello",
+        "barrio": "Niquía",
+        "relato": "Paula tiene 34 años y trabaja en un call center bilingüe en el norte de Medellín, en turno partido, atendiendo reclamos de una aerolínea extranjera. Vive en Niquía, Bello, con su hijo Martín, de seis años, en un apartamento que arrienda desde que se separó hace año y medio. Su mamá vive en Copacabana y le ayuda con Martín los días largos; su mejor amiga, Carolina, es la que la saca de la casa los sábados. Estudió diseño gráfico pero dejó de ejercer cuando nació el niño, y todavía hace ilustraciones por encargo en las noches, más por gusto que por plata. Lee mucho sobre consumo responsable, separa la basura con disciplina y le cuesta comprarles a empresas que, según ella, no respetan a la gente. Atender quejas ocho horas al día la volvió experta en detectar promesas imposibles y en reconocer cuándo un mensaje está hecho para presionar. La cuota alimentaria del papá de Martín llega tarde casi siempre, así que a mitad de mes cuenta los pesos. Pidió a Brasa Aburrá una sola vez, en la casa de Carolina, y no recuerda haber dado permiso para recibir publicidad. Cuida mucho su celular: es la única hora del día que siente propia.",
+        "rasgos": {
+          "apertura": "alto",
+          "responsabilidad": "medio",
+          "extraversion": "bajo",
+          "amabilidad": "medio",
+          "neuroticismo": "medio"
+        },
+        "valores": [
+          "autodireccion",
+          "universalismo"
+        ],
+        "contexto": {
+          "circulo_cercano": "Separada, vive con su hijo Martín, de 6 años; su mejor amiga Carolina y su mamá, que vive en Copacabana, son las que opinan en sus decisiones",
+          "entorno": "Niquía, Bello, estrato 3",
+          "cultura": "Paisa de Bello, millennial, criada católica pero hoy sin práctica; lee mucho sobre consumo responsable"
+        },
+        "situacion": {
+          "etapa_de_vida": "Mamá sola de un niño pequeño, reorganizando su vida después de la separación",
+          "preocupaciones": "Que el turno partido no le deje tiempo con Martín y que la cuota alimentaria siga llegando tarde",
+          "momento_del_mes": "Mitad de mes, justa de plata porque la cuota del papá de Martín no ha llegado",
+          "tiempo_y_paciencia": "Poca: lee WhatsApp entre llamadas del trabajo y le molesta que le escriban marcas a las que no les dio su número"
+        },
+        "marca": {
+          "relacion": "nueva",
+          "detalle": "Pidió a Brasa Aburrá una sola vez, hace un mes, en la casa de Carolina; no recuerda haber aceptado que le mandaran publicidad"
+        },
+        "canales": {
+          "whatsapp": "Trabajo, el colegio de Martín y su mamá; bloquea sin pensarlo a las marcas que le escriben sin permiso",
+          "instagram": "Sigue cuentas de consumo responsable y de crianza; casi no publica"
+        }
+      }
+    ],
+    "avisos": []
+  },
+  "costo_grupo": {
+    "llamadas": 1,
+    "tokens_entrada": 3870,
+    "tokens_salida": 6915,
+    "usd": 0.1153
+  },
+  "sin_sintesis": null,
+  "etiquetas": {
+    "consecuencias": {
+      "ni_lo_vio": "Ni lo vio",
+      "lo_ignora": "Lo vio y siguió de largo",
+      "actua": "Actúa (compra, responde, comparte)",
+      "desconfia": "Se queda, pero desconfiando",
+      "se_va_callado": "Se va callado",
+      "reclama": "Reclama en público"
+    },
+    "lectura": [
+      {
+        "clave": "bueno_o_malo",
+        "pregunta": "¿Es bueno o malo para mí?"
+      },
+      {
+        "clave": "le_cree",
+        "pregunta": "¿Le creo, o me suena a cuento?"
+      },
+      {
+        "clave": "la_entienden",
+        "pregunta": "¿Siento que me entienden, o que me echan la culpa?"
+      },
+      {
+        "clave": "decide_con_calma",
+        "pregunta": "¿Puedo decidir con calma, o siento que me acorralan?"
+      },
+      {
+        "clave": "encaja_con_lo_que_valora",
+        "pregunta": "¿Encaja con lo que valoro?"
+      },
+      {
+        "clave": "le_gusta_como_se_ve_y_suena",
+        "pregunta": "¿Me gusta cómo se ve y cómo suena?"
+      },
+      {
+        "clave": "que_dirian_los_suyos",
+        "pregunta": "¿Qué dirían los míos?"
+      },
+      {
+        "clave": "que_trae_con_la_marca",
+        "pregunta": "¿Qué traigo yo con esta marca?"
+      }
+    ],
+    "canales": {
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "tiktok": "TikTok",
+      "linkedin": "LinkedIn",
+      "email": "Email",
+      "apps": "Publicidad en Apps"
+    }
+  }
+}

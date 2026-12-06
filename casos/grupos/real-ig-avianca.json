@@ -1,0 +1,216 @@
+{
+  "nombre": "real-ig-avianca",
+  "publico": "colombianos de 20 a 55 años, de distintas ciudades y estratos, que viajan en Avianca y usan Instagram todos los días",
+  "marca": "Avianca",
+  "personas": [
+    {
+      "nombre": "Mariana Londoño",
+      "relato": "Mariana tiene 34 años y vive en el norte de Bogotá, en un apartamento de estrato 5 que comparte con su esposo, ambos sin hijos todavía. Trabaja como gerente de marca en una multinacional de consumo y viaja casi cada mes a Medellín o Barranquilla por reuniones. Le fascina la gastronomía: los fines de semana recorre restaurantes nuevos y guarda reseñas en una libreta física, algo que contrasta con su vida digital llena de tableros de Excel. Es sistemática con su plata: separa un porcentaje fijo para ahorro, otro para viajes y otro para 'gustos'. Con Avianca tiene LifeMiles Elite Silver desde hace tres años; usa los puntos para llevar a su mamá a San Andrés cada diciembre. Le gusta que el check-in por la app sea rápido y que casi siempre la webcheckeen sin filas. Su preocupación actual es un proceso de ascenso en el trabajo que depende de un proyecto que lidera con un equipo en Chile. A mitad de mes anda con plata holgada porque recién cobró el bono trimestral. Tiene paciencia moderada para publicidad: si el anuncio no conecta en los primeros segundos, sigue scrolleando sin culpa.",
+      "rasgos": {
+        "apertura": "medio",
+        "responsabilidad": "alto",
+        "extraversion": "medio",
+        "amabilidad": "medio",
+        "neuroticismo": "bajo"
+      },
+      "valores": [
+        "logro",
+        "seguridad",
+        "autodireccion"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su esposo, habla seguido con su mamá en Cartagena y con su equipo de trabajo por Teams",
+        "entorno": "Bogotá, barrio Usaquén, estrato 5",
+        "cultura": "Región andina, generación millennial, sin práctica religiosa activa"
+      },
+      "situacion": {
+        "etapa_de_vida": "Profesional consolidada buscando ascenso laboral",
+        "preocupaciones": "El resultado de un proyecto clave para su promoción",
+        "momento_del_mes": "Mitad de mes, con plata holgada por bono reciente",
+        "tiempo_y_paciencia": "Poca paciencia, decide en segundos si sigue viendo un anuncio"
+      },
+      "marca": {
+        "relacion": "cliente_contento",
+        "detalle": "Tiene LifeMiles Elite Silver y usa los puntos acumulados para viajes familiares cada diciembre"
+      },
+      "canales": {
+        "whatsapp": "Grupos de trabajo y familia, revisa cada hora",
+        "instagram": "Sigue cuentas de restaurantes y de viajes, usa historias para guardar reseñas"
+      }
+    },
+    {
+      "nombre": "Jairo Osorio",
+      "relato": "Jairo tiene 52 años y vive en Belén, Medellín, en una casa de estrato 3 que comparte con su esposa y su hija de 19 años que estudia enfermería. Es contador independiente, lleva la contabilidad de tres ferreterías del barrio y entre semana juega ajedrez por internet con un primo que vive en España, algo que nadie en su familia entendería que lo relaja tanto. Hace ocho meses voló con Avianca a Bogotá por un asunto médico de su mamá; el vuelo se canceló sin aviso claro y terminó pagando un hotel de su bolsillo. Pidió reembolso por el servicio al cliente, le dieron un número de caso, y desde entonces solo recibe respuestas automáticas. Ese dinero, unos 380 mil pesos, todavía no se lo han devuelto, y eso le pesa porque coincide con el semestre de su hija. Es cuidadoso con cada peso: lleva un cuaderno de gastos a mano, aunque también usa una app de finanzas en el celular. Está a fin de mes, apretado, esperando el pago de un cliente que se demora. Tiene poca paciencia para publicidad de aerolíneas: apenas ve el logo de Avianca, su primer impulso es comentar sobre el reembolso pendiente.",
+      "rasgos": {
+        "apertura": "bajo",
+        "responsabilidad": "alto",
+        "extraversion": "bajo",
+        "amabilidad": "medio",
+        "neuroticismo": "alto"
+      },
+      "valores": [
+        "seguridad",
+        "tradicion"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su esposa e hija, habla seguido con su primo en España por videollamada",
+        "entorno": "Medellín, barrio Belén, estrato 3",
+        "cultura": "Región paisa, generación de transición entre X y baby boomer, católico practicante moderado"
+      },
+      "situacion": {
+        "etapa_de_vida": "Padre con hija universitaria, sosteniendo gastos familiares",
+        "preocupaciones": "El reembolso pendiente y los gastos del semestre de su hija",
+        "momento_del_mes": "Fin de mes, apretado de plata esperando pago de un cliente",
+        "tiempo_y_paciencia": "Muy poca paciencia con marketing de aerolíneas, se irrita rápido"
+      },
+      "marca": {
+        "relacion": "cliente_con_queja_abierta",
+        "detalle": "Vuelo cancelado sin aviso hace ocho meses; reembolso de 380 mil pesos nunca resuelto por servicio al cliente"
+      },
+      "canales": {
+        "whatsapp": "Grupo familiar y de clientes contables, revisa varias veces al día",
+        "instagram": "Cuenta poco activa, solo para ver fotos de su hija y de ajedrez"
+      }
+    },
+    {
+      "nombre": "Laura Jiménez",
+      "relato": "Laura tiene 26 años y vive en Cali, en un apartamento de estrato 4 que comparte con dos amigas de la universidad. Estudió finanzas pero terminó trabajando en producción de eventos corporativos, algo que sorprende a su familia porque ella es la más 'cuadriculada' de sus hermanos y ahora vive entre tarimas y luces. Su gusto raro es el paracaidismo: salta cada dos o tres meses en Roldanillo y guarda los videos como trofeos. Viaja seguido por trabajo y por placer, casi siempre con Avianca porque acumula puntos LifeMiles que luego usa para escapadas a San Andrés con sus amigas. Le encanta la salsa, baila en un grupo amateur los martes, y gasta buena parte de su plata en ropa de baile y en vuelos de último minuto cuando encuentra promociones. Está en un buen momento: acaba de cobrar la quincena y un bono por un evento grande que organizó. Su preocupación actual es si su contrato se renueva para el próximo semestre, porque trabaja por proyectos. Tiene bastante paciencia para contenido de marcas si es visualmente atractivo o le genera antojo de viajar; se detiene a ver reels completos si la música le gusta.",
+      "rasgos": {
+        "apertura": "alto",
+        "responsabilidad": "medio",
+        "extraversion": "alto",
+        "amabilidad": "medio",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "estimulacion",
+        "hedonismo",
+        "autodireccion"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con dos amigas, habla seguido con su mamá en Palmira y con su grupo de salsa",
+        "entorno": "Cali, barrio Tequendama, estrato 4",
+        "cultura": "Región Valle del Cauca, generación Z tardía, sin práctica religiosa"
+      },
+      "situacion": {
+        "etapa_de_vida": "Joven profesional en contratos por proyecto, construyendo independencia",
+        "preocupaciones": "La renovación de su contrato laboral para el próximo semestre",
+        "momento_del_mes": "Recién cobrada quincena más bono, buen ánimo y plata disponible",
+        "tiempo_y_paciencia": "Bastante paciencia si el contenido es visual y llamativo"
+      },
+      "marca": {
+        "relacion": "cliente_contento",
+        "detalle": "Acumula LifeMiles con vuelos frecuentes y los usa para escapadas a San Andrés con amigas"
+      },
+      "canales": {
+        "whatsapp": "Grupo de amigas y de salsa, revisa constantemente",
+        "instagram": "Muy activa, publica reels de viajes y de paracaidismo casi a diario"
+      }
+    },
+    {
+      "nombre": "Esteban Cárdenas",
+      "relato": "Esteban tiene 45 años y vive en Barranquilla, en el barrio Boston, estrato 2, con su esposa y sus dos hijos adolescentes. Tiene un negocio pequeño de materiales de construcción que heredó de su papá y que ha hecho crecer con mucho esfuerzo. Lo que nadie se espera de él es que en las noches hornea tortas decoradas para cumpleaños del barrio, algo que empezó como terapia después de un problema de salud hace unos años. Viaja poco, pero cuando lo hace es con Avianca porque considera que es la aerolínea 'seria' del país. Hace cinco meses su maleta se perdió en un vuelo a Bogotá por un negocio y tardaron casi un mes en devolverla, ya sin varias herramientas de muestra que llevaba para un cliente; el reclamo de compensación nunca se resolvió del todo. Eso le dejó desconfianza, aunque sigue viendo a Avianca como referente nacional. Es un hombre de rutinas fijas, revisa cuentas del negocio cada noche. Está a mitad de mes, con flujo de caja normal pero pendiente de un pago grande de un cliente. Tiene poca paciencia para publicidad larga, prefiere algo directo y corto.",
+      "rasgos": {
+        "apertura": "medio",
+        "responsabilidad": "alto",
+        "extraversion": "medio",
+        "amabilidad": "alto",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "logro",
+        "poder"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con esposa y dos hijos adolescentes, su esposa opina en decisiones del negocio",
+        "entorno": "Barranquilla, barrio Boston, estrato 2",
+        "cultura": "Región Caribe, generación X, católico de misa ocasional"
+      },
+      "situacion": {
+        "etapa_de_vida": "Dueño de negocio familiar consolidando su crecimiento",
+        "preocupaciones": "Un pago pendiente de un cliente grande que afecta su flujo de caja",
+        "momento_del_mes": "Mitad de mes, flujo normal pero con pago importante pendiente",
+        "tiempo_y_paciencia": "Poca paciencia, prefiere publicidad corta y directa"
+      },
+      "marca": {
+        "relacion": "cliente_con_queja_abierta",
+        "detalle": "Maleta perdida en vuelo de negocios hace cinco meses, compensación nunca resuelta completamente"
+      },
+      "canales": {
+        "whatsapp": "Grupo del negocio y familiar, revisa todo el día por temas de trabajo",
+        "instagram": "Sigue páginas de recetas de repostería y de materiales de construcción"
+      }
+    },
+    {
+      "nombre": "Camila Restrepo",
+      "relato": "Camila tiene 29 años y vive en Bucaramanga, en un apartamento de estrato 3 que alquila sola después de terminar una relación larga. Trabaja en una fundación ambiental y viaja seguido a comunidades rurales de Santander y a Bogotá para reuniones con cooperantes internacionales. Le importa mucho la sostenibilidad, aunque tiene una contradicción que la hace reír cuando se la mencionan: le encanta la moda rápida y compra ropa económica en línea cada vez que puede, algo que choca con su discurso ambiental. Gasta su plata entre ahorro para un posgrado y gustos pequeños como maquillaje y salidas a cine. Vuela con Avianca para los viajes de trabajo porque la fundación tiene convenio corporativo, y hasta ahora el servicio le ha parecido cumplido: vuelos puntuales y buena atención cuando tuvo que cambiar una fecha por una emergencia familiar. Su preocupación actual es el futuro de la financiación del proyecto donde trabaja, que depende de una donación internacional que podría no renovarse. Está en quincena, con plata ajustada porque acaba de pagar un curso. Tiene paciencia media para publicidad: la ve completa si siente que la marca se preocupa por algo más que vender.",
+      "rasgos": {
+        "apertura": "alto",
+        "responsabilidad": "medio",
+        "extraversion": "medio",
+        "amabilidad": "alto",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "universalismo",
+        "benevolencia",
+        "autodireccion"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive sola, habla seguido con su hermana en Cúcuta y con su equipo de la fundación",
+        "entorno": "Bucaramanga, barrio Cabecera, estrato 3",
+        "cultura": "Región Santander, generación millennial, sin práctica religiosa activa"
+      },
+      "situacion": {
+        "etapa_de_vida": "Profesional independiente reconstruyendo su vida tras una ruptura",
+        "preocupaciones": "La posible pérdida de financiación del proyecto donde trabaja",
+        "momento_del_mes": "Quincena, plata ajustada por pago reciente de un curso",
+        "tiempo_y_paciencia": "Paciencia media, se queda si percibe un propósito genuino en la marca"
+      },
+      "marca": {
+        "relacion": "cliente_contento",
+        "detalle": "Vuela por convenio corporativo de su fundación y tuvo buena atención al cambiar un vuelo por emergencia familiar"
+      },
+      "canales": {
+        "whatsapp": "Grupo de trabajo y familiar, revisa varias veces al día",
+        "instagram": "Sigue cuentas ambientales y de moda, publica poco pero consume mucho contenido"
+      }
+    },
+    {
+      "nombre": "Rodrigo Fonseca",
+      "relato": "Rodrigo tiene 55 años y vive en Pereira, en una casa de estrato 3 que comparte con su esposa, ya jubilados los dos. Fue profesor de historia en un colegio público durante treinta años y ahora dedica su tiempo a cuidar una pequeña huerta y a algo que pocos esperarían de un profesor retirado: compite en torneos locales de billar los fines de semana. Sus hijos ya viven en otras ciudades, uno en Bogotá y otra en Canadá, y los visita una o dos veces al año, siempre con Avianca porque dice que es 'la aerolínea con la que uno creció viendo el mapa de Colombia en la cola del avión'. Le tiene cariño a la marca desde que era niño y su papá trabajaba en el aeropuerto de Pereira. Gasta su pensión con cuidado: separa para medicinas, para la huerta y para un viaje anual a visitar a su hija. Su preocupación actual es la salud de su esposa, que tiene una cita médica pendiente de resultados. Está a fin de mes, con la pensión ya gastada en gran parte. Tiene paciencia alta para publicidad si apela a la nostalgia o a lo nacional, se queda viendo todo el anuncio.",
+      "rasgos": {
+        "apertura": "bajo",
+        "responsabilidad": "alto",
+        "extraversion": "bajo",
+        "amabilidad": "alto",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "tradicion",
+        "benevolencia",
+        "seguridad"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su esposa, habla por videollamada con sus hijos en Bogotá y Canadá",
+        "entorno": "Pereira, barrio Los Álamos, estrato 3",
+        "cultura": "Región Eje Cafetero, generación baby boomer, católico practicante"
+      },
+      "situacion": {
+        "etapa_de_vida": "Jubilado cuidando a su esposa y su huerta",
+        "preocupaciones": "Resultados médicos pendientes de su esposa",
+        "momento_del_mes": "Fin de mes, pensión ya mayormente gastada",
+        "tiempo_y_paciencia": "Mucha paciencia, especialmente con publicidad nostálgica o patriótica"
+      },
+      "marca": {
+        "relacion": "cliente_contento",
+        "detalle": "Vuela con Avianca desde joven por tradición familiar, su papá trabajó en el aeropuerto de Pereira"
+      },
+      "canales": {
+        "whatsapp": "Grupo familiar con hijos y grupo de billar, revisa un par de veces al día",
+        "instagram": "Cuenta nueva que le abrió su hija, sigue páginas de historia y de billar"
+      }
+    }
+  ],
+  "avisos": []
+}

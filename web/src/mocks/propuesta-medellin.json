@@ -1,0 +1,92 @@
+{
+  "ok": true,
+  "propuesta": {
+    "ciudad": "Medellín y el Valle de Aburrá",
+    "publico": "Hogares del Valle de Aburrá que piden domicilios de comida por WhatsApp, de estrato 2 a 4: una persona en Manrique, una en Laureles, una en La Magnolia (Envigado), una en Santa María (Itagüí), una en Belén y una en Niquía (Bello).",
+    "marca": "Brasa Aburrá",
+    "zonas": [
+      {
+        "zona": "Manrique",
+        "personas": 1,
+        "perfil": "Hogares de estrato 2 con turnos largos, que piden comida para toda la familia cuando llega la quincena"
+      },
+      {
+        "zona": "Laureles",
+        "personas": 1,
+        "perfil": "Gente joven de estrato 4 que vive sola, trabaja desde la casa y pide domicilio casi todos los días"
+      },
+      {
+        "zona": "La Magnolia, Envigado",
+        "personas": 1,
+        "perfil": "Personas mayores que viven solas, compran en el negocio de la esquina y miran con recelo los mensajes de números que no conocen"
+      },
+      {
+        "zona": "Santa María, Itagüí",
+        "personas": 1,
+        "perfil": "Jóvenes de estrato 2 que estudian y trabajan, con el celular lleno de chats sin leer y poca plata para antojos"
+      },
+      {
+        "zona": "Belén",
+        "personas": 1,
+        "perfil": "Familias de estrato 3 que cuidan cada peso y comparan precios entre los asaderos del barrio"
+      },
+      {
+        "zona": "Niquía, Bello",
+        "personas": 1,
+        "perfil": "Mamás o papás que crían solos, con turnos partidos, y piden domicilio los días que no alcanzan a cocinar"
+      }
+    ],
+    "razones": [
+      "La pieza promete el pollo en 40 minutos, así que el panel sale de barrios del norte, el centro y el sur del Valle de Aburrá a los que un asadero de la zona podría llegar a tiempo.",
+      "Por WhatsApp el mensaje le llega a cualquiera que esté en la lista de contactos del negocio, a la hora que sea: por eso el panel mezcla edades, horarios y maneras de usar el celular, desde quien vive pegado a los chats hasta quien casi no los abre.",
+      "El combo cuesta $39.900 y es para compartir: no pesa igual en una casa de estrato 2 que vive de la quincena que en un apartamento de estrato 4, y el panel va de un extremo al otro."
+    ],
+    "dudas": [
+      "La pieza no dice la ciudad: se asumió Medellín y el Valle de Aburrá por el nombre de la marca.",
+      "No se sabe si quien recibe el mensaje ya le compró a la marca, si dio su número para recibir ofertas o si tiene algún reclamo pendiente; eso cambia mucho la lectura y conviene contarlo antes de simular.",
+      "No se sabe hasta dónde llega el domicilio: si no cubre todo el Valle de Aburrá, habría que cambiar las zonas de Bello, Itagüí y Envigado por barrios de Medellín."
+    ],
+    "reputacion": {
+      "marca": "Brasa Aburrá",
+      "ciudad": "Medellín",
+      "fecha_sondeo": "2026-10-15T12:00:00",
+      "vigente_hasta": "2030-10-22T12:00:00",
+      "reconocimiento": "alto",
+      "temperatura": "friccion_latente",
+      "dolores_recurrentes": [
+        "Quejas reiteradas en TikTok y X por demoras de más de 1 hora en domicilios en días de lluvia",
+        "Percepción de alza reciente en precios de combos familiares",
+        "Falta de respuesta y lentitud en reembolsos por pedidos incompletos"
+      ],
+      "virtudes_reconocidas": [
+        "Sabor tradicional del pollo asado y papas criollas elogiado por clientes antiguos",
+        "Buena atención y porciones generosas cuando se consume en mesas del local"
+      ],
+      "menciones_clave": [
+        {
+          "plataforma": "tiktok",
+          "resumen": "Video viral mostrando pedido de Brasa Aburrá que llegó frío tras 90 minutos de espera en El Poblado.",
+          "sentimiento": "negativo"
+        },
+        {
+          "plataforma": "twitter",
+          "resumen": "Hilo con quejas sobre cobros duplicados en la pasarela de WhatsApp sin solución oportuna.",
+          "sentimiento": "negativo"
+        },
+        {
+          "plataforma": "google_reviews",
+          "resumen": "Reseña de 5 estrellas destacando el sazón y las arepas de queso cuando se recoge en el punto de venta.",
+          "sentimiento": "positivo"
+        }
+      ],
+      "resumen_ejecutivo": "Marca con alto arraigo tradicional en el Valle de Aburrá y lealtad por sabor, pero con fricción creciente en canales digitales por tiempos de entrega y soporte post-venta.",
+      "origen": "muestra_demo"
+    }
+  },
+  "costo": {
+    "llamadas": 1,
+    "tokens_entrada": 1480,
+    "tokens_salida": 760,
+    "usd": 0.0158
+  }
+}

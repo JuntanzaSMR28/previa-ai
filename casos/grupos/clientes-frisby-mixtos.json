@@ -1,0 +1,218 @@
+{
+  "nombre": "clientes-frisby-mixtos",
+  "publico": "clientes de Frisby en Medellín que hacen sus pedidos por WhatsApp",
+  "marca": "Frisby",
+  "personas": [
+    {
+      "nombre": "Rosalba",
+      "relato": "Rosalba tiene 58 años y vive en el barrio Belén Rincón, en un apartamento de dos alcobas que comparte con su esposo jubilado y, de vez en cuando, con su hija que llega los fines de semana con los nietos. Trabajó treinta años como secretaria en una notaría y ahora se dedica a la casa, a su grupo de oración los martes y a cuidar un jardín de materas en el balcón. El domingo es sagrado para ella: después de misa de diez, pide el combo familiar de Frisby por WhatsApp porque dice que cocinar para toda la familia ya la cansa las rodillas. Lleva pidiendo así desde que su hija le enseñó a usar el catálogo por el celular, hace unos cuatro años, y siempre llega completo y caliente al edificio. Le preocupa la salud de su esposo, que tiene la presión alta, y por eso vigila que no coma mucho de lo frito, aunque ella sí se da el gusto. El dinero lo maneja con cuidado porque dependen de dos pensiones modestas, pero el domingo de pollo no lo sacrifica. No tiene mucha paciencia para publicidad larga, prefiere algo corto y claro, como los mensajes que recibe en el grupo de la iglesia.",
+      "rasgos": {
+        "apertura": "bajo",
+        "responsabilidad": "alto",
+        "extraversion": "medio",
+        "amabilidad": "alto",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "tradicion",
+        "seguridad",
+        "benevolencia"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su esposo jubilado, su hija y nietos la visitan los fines de semana, opina mucho su grupo de oración",
+        "entorno": "Belén Rincón, Medellín, estrato 3",
+        "cultura": "Antioqueña, generación mayor, católica practicante"
+      },
+      "situacion": {
+        "etapa_de_vida": "Jubilación reciente del esposo, nido con visitas frecuentes de hijos y nietos",
+        "preocupaciones": "La presión arterial de su esposo y estirar la pensión hasta fin de mes",
+        "momento_del_mes": "Mitad de mes, tranquila porque ya pagó los servicios",
+        "tiempo_y_paciencia": "Poca paciencia para anuncios largos, prefiere mensajes breves y directos"
+      },
+      "marca": {
+        "relacion": "cliente_contento",
+        "detalle": "Pide el combo familiar todos los domingos por WhatsApp desde hace cuatro años, siempre llega bien y a tiempo"
+      },
+      "canales": {
+        "whatsapp": "Lo usa a diario para hablar con su familia y hacer el pedido dominical",
+        "instagram": "Casi no lo abre, solo mira fotos que sube su hija"
+      }
+    },
+    {
+      "nombre": "Andrés Felipe",
+      "relato": "Andrés Felipe tiene 24 años y vive solo en un apartaestudio en Laureles que paga con lo que le entra haciendo diseño gráfico freelance para marcas pequeñas de ropa. Sus papás viven en Rionegro y hablan con él más que todo por videollamada los domingos. Le gusta el vinilo viejo, tiene una colección de discos de salsa que compró en San Alejo, algo que nadie esperaría de alguien que pasa el día pegado a una tablet gráfica. Trabaja de noche muchas veces porque los clientes le piden cambios de última hora, y ahí es cuando pide Frisby por WhatsApp, casi siempre después de las once, porque es de los pocos lugares que todavía le contestan a esa hora. Le importa sentirse independiente y no depender de horarios fijos, por eso escogió el freelance aunque a veces la plata sea inestable. Gasta poco en salidas y mucho en equipos de diseño y suscripciones de software. Le preocupa no tener ingresos fijos ni seguridad social clara, y eso lo tiene pensando en buscar algo más estable el próximo año. Tiene paciencia para ver anuncios creativos si le llaman la atención visualmente, pero cero tolerancia con publicidad genérica o mal diseñada; eso lo saca de la pieza de inmediato.",
+      "rasgos": {
+        "apertura": "alto",
+        "responsabilidad": "medio",
+        "extraversion": "bajo",
+        "amabilidad": "medio",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "autodireccion",
+        "estimulacion",
+        "hedonismo"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive solo, habla con sus papás por videollamada los domingos, sus decisiones las consulta poco con otros",
+        "entorno": "Laureles, Medellín, estrato 4",
+        "cultura": "Antioqueño, millennial urbano, sin práctica religiosa"
+      },
+      "situacion": {
+        "etapa_de_vida": "Adulto joven independiente, construyendo su negocio freelance",
+        "preocupaciones": "La inestabilidad de ingresos y la falta de seguridad social",
+        "momento_del_mes": "Depende del mes, ahora está en un pico bueno por un proyecto grande",
+        "tiempo_y_paciencia": "Poca paciencia con publicidad genérica, pero se detiene si el diseño es llamativo"
+      },
+      "marca": {
+        "relacion": "cliente_contento",
+        "detalle": "Pide Frisby casi siempre después de las once de la noche cuando trabaja hasta tarde, y valora que siempre le respondan por WhatsApp a esa hora"
+      },
+      "canales": {
+        "whatsapp": "Canal principal para pedir comida y hablar con clientes",
+        "instagram": "Lo usa profesionalmente para mostrar su portafolio de diseño"
+      }
+    },
+    {
+      "nombre": "Marleny",
+      "relato": "Marleny tiene 45 años y trabaja como enfermera jefe en un hospital del centro de Medellín, turno que a veces la deja agotada hasta las ocho de la noche. Vive en Robledo con su esposo, que es taxista, y sus dos hijos adolescentes que están en el colegio público del barrio. Le importa mucho que la familia coma bien pese al poco tiempo que tiene, y por eso el viernes, cuando termina turno largo, pide por WhatsApp un combo grande de Frisby para que nadie tenga que cocinar. Lo hace desde hace más de cinco años, cuando una compañera del hospital le mostró que podía pedir sin llamar y sin esperar en fila. Algo que no esperarían de ella es que en sus ratos libres, que son pocos, le encanta ver telenovelas turcas dobladas, una costumbre que comparte con su mamá por videollamada los domingos. El dinero lo cuida porque entre las cuotas del carro de su esposo y los útiles de los muchachos no sobra mucho, pero el viernes de pollo es un gasto que no negocia porque es el único momento en que toda la familia se sienta junta a comer. Tiene poca paciencia para publicidad larga entre turno y turno, pero si algo le toca el tema de la familia, se detiene a mirarlo.",
+      "rasgos": {
+        "apertura": "medio",
+        "responsabilidad": "alto",
+        "extraversion": "medio",
+        "amabilidad": "alto",
+        "neuroticismo": "bajo"
+      },
+      "valores": [
+        "benevolencia",
+        "conformidad",
+        "seguridad"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su esposo taxista y dos hijos adolescentes, habla con su mamá por videollamada los domingos",
+        "entorno": "Robledo, Medellín, estrato 2",
+        "cultura": "Antioqueña, generación X, católica no muy practicante"
+      },
+      "situacion": {
+        "etapa_de_vida": "Madre de adolescentes, trabajando turnos largos en salud",
+        "preocupaciones": "El poco tiempo para la familia y estirar el presupuesto con dos hijos en el colegio",
+        "momento_del_mes": "Quincena, momento en que se da el gusto del pedido grande",
+        "tiempo_y_paciencia": "Poca paciencia entre turnos, pero se detiene con temas de familia"
+      },
+      "marca": {
+        "relacion": "cliente_contento",
+        "detalle": "Pide el combo grande por WhatsApp cada viernes después del turno hace más de cinco años, sin fallas notables"
+      },
+      "canales": {
+        "whatsapp": "Lo usa para pedidos y para el grupo de mamás del colegio",
+        "instagram": "Lo revisa poco, solo para ver fotos de su familia"
+      }
+    },
+    {
+      "nombre": "Jonathan",
+      "relato": "Jonathan tiene 33 años y trabaja vendiendo seguros de vida puerta a puerta y por teléfono en el sector de Belén y Guayabal. Vive en arriendo en un apartamento pequeño con su pareja, que trabaja en un call center, y no tienen hijos todavía porque están ahorrando para eso. Le gusta el ajedrez, juega torneos en línea de madrugada, algo que sorprende a quienes lo conocen solo como el vendedor extrovertido que siempre está saludando gente en la calle. Hace tres semanas pidió un combo de Frisby por WhatsApp para celebrar que cerró una venta importante, pero el pedido llegó frío, como si lo hubieran dejado esperando mucho tiempo antes de despacharlo. Reclamó por el mismo WhatsApp y le dijeron que le devolverían parte de la plata, pero todavía no ha pasado nada, y eso lo tiene con rabia porque siente que no lo toman en serio. Le importa mucho sentirse respetado y que reconozcan su esfuerzo, tanto en el trabajo como en lo que compra. El dinero anda ajustado este mes porque tuvo gastos médicos inesperados con su pareja. Tiene poca paciencia para publicidad bonita si detrás hay una marca que no resuelve sus problemas; para él eso es pura fachada.",
+      "rasgos": {
+        "apertura": "medio",
+        "responsabilidad": "medio",
+        "extraversion": "alto",
+        "amabilidad": "medio",
+        "neuroticismo": "alto"
+      },
+      "valores": [
+        "logro",
+        "poder",
+        "seguridad"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su pareja, sin hijos, habla mucho con sus compañeros de ventas",
+        "entorno": "Belén, Medellín, estrato 3",
+        "cultura": "Antioqueño, millennial, sin práctica religiosa definida"
+      },
+      "situacion": {
+        "etapa_de_vida": "Pareja joven ahorrando para formar familia",
+        "preocupaciones": "Gastos médicos inesperados y sentir que no lo toman en serio como cliente",
+        "momento_del_mes": "Fin de mes, plata ajustada por gastos médicos",
+        "tiempo_y_paciencia": "Poca paciencia, desconfía de publicidad bonita si la marca no resuelve sus reclamos"
+      },
+      "marca": {
+        "relacion": "cliente_con_queja_abierta",
+        "detalle": "Pedido llegó frío hace tres semanas, reclamó por WhatsApp y le prometieron reembolso parcial que aún no ha recibido"
+      },
+      "canales": {
+        "whatsapp": "Canal principal para trabajo y reclamos",
+        "instagram": "Lo usa para mostrar su vida de vendedor exitoso"
+      }
+    },
+    {
+      "nombre": "Catalina",
+      "relato": "Catalina tiene 29 años y es profesora de biología en un colegio público de Aranjuez, barrio donde también vive con su mamá, ya mayor, y su hermano menor que está terminando el bachillerato. Le importa mucho la justicia social, participa en un grupo de profesores que hace veeduría sobre la alimentación escolar, y por eso le pesa cuando siente que una empresa no cumple lo que promete, sea del colegio o de su propia casa. Hace dos semanas pidió Frisby por WhatsApp para la cena de cumpleaños de su hermano y llegó sin las papas y sin una de las bebidas que había pagado. Reclamó esa misma noche por el chat y le dijeron que revisarían el caso, pero no ha tenido respuesta desde entonces, lo que la tiene indignada porque siente que la trataron como un número más. Algo que no esperarían de ella es que, siendo tan comprometida con causas sociales, le encanta el reguetón viejo y lo pone a todo volumen limpiando la casa los sábados. El dinero le alcanza justo porque su sueldo de profesora no es alto y ayuda con los gastos de la casa. Tiene poca paciencia para publicidad que suene bonita pero vacía; prefiere marcas que le muestren hechos concretos de cómo resuelven sus errores.",
+      "rasgos": {
+        "apertura": "medio",
+        "responsabilidad": "alto",
+        "extraversion": "medio",
+        "amabilidad": "medio",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "universalismo",
+        "autodireccion",
+        "benevolencia"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su mamá y su hermano menor, participa en un grupo de profesores activista",
+        "entorno": "Aranjuez, Medellín, estrato 2",
+        "cultura": "Antioqueña, millennial, católica en lo cultural pero no practicante"
+      },
+      "situacion": {
+        "etapa_de_vida": "Adulta joven sosteniendo económicamente a su familia junto con su mamá",
+        "preocupaciones": "La sensación de injusticia cuando las marcas no cumplen y el ajuste económico del hogar",
+        "momento_del_mes": "Quincena, con el sueldo recién pagado pero ya comprometido en gastos fijos",
+        "tiempo_y_paciencia": "Poca paciencia con publicidad vacía, exige hechos concretos"
+      },
+      "marca": {
+        "relacion": "cliente_con_queja_abierta",
+        "detalle": "Pedido para el cumpleaños de su hermano llegó incompleto hace dos semanas, reclamó por WhatsApp y no ha recibido respuesta"
+      },
+      "canales": {
+        "whatsapp": "Lo usa para pedidos y para coordinar el grupo de veeduría escolar",
+        "instagram": "Sigue cuentas de causas sociales y poco contenido comercial"
+      }
+    },
+    {
+      "nombre": "Wilmar",
+      "relato": "Wilmar tiene 19 años y vive con su mamá en Manrique, en una casa que comparten con una tía y dos primos pequeños. Trabaja como domiciliario en moto para otra empresa de comida distinta a Frisby, cosa que lo hace mirar con ojo crítico cualquier pedido que le llegue mal, porque él sabe de primera mano lo que implica despachar a tiempo. Estudia los fines de semana un técnico en sistemas en una institución del barrio, con la idea de dejar la moto en un par de años y trabajar en soporte técnico. Hace diez días pidió Frisby por WhatsApp para la cena de cumpleaños de su mamá y el pedido llegó más de una hora tarde, cuando ya casi todos se habían ido a dormir. Reclamó esa misma noche y le ofrecieron un descuento para la próxima compra, pero a él no le interesa un descuento, quiere que entiendan que le dañaron una celebración familiar que había planeado con cuidado. Le importa mucho cuidar a su mamá, que trabaja como aseadora y llega cansada, por eso organizar esa cena significaba tanto. El dinero lo maneja con cuidado porque entre el estudio y ayudar en la casa no le queda mucho margen. Tiene poca paciencia para publicidad si no resuelve antes los reclamos pendientes que tiene con la marca.",
+      "rasgos": {
+        "apertura": "medio",
+        "responsabilidad": "medio",
+        "extraversion": "medio",
+        "amabilidad": "alto",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "benevolencia",
+        "seguridad",
+        "logro"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su mamá, una tía y dos primos pequeños, trabaja de domiciliario y estudia los fines de semana",
+        "entorno": "Manrique, Medellín, estrato 2",
+        "cultura": "Antioqueño, generación Z, católico familiar"
+      },
+      "situacion": {
+        "etapa_de_vida": "Joven trabajando y estudiando para mejorar su futuro laboral",
+        "preocupaciones": "El cansancio de su mamá y que le hayan dañado una celebración familiar importante",
+        "momento_del_mes": "Fin de mes, plata justa entre estudio y aporte a la casa",
+        "tiempo_y_paciencia": "Poca paciencia, exige soluciones reales antes de aceptar descuentos o promesas"
+      },
+      "marca": {
+        "relacion": "cliente_con_queja_abierta",
+        "detalle": "Pedido para el cumpleaños de su mamá llegó más de una hora tarde hace diez días, reclamó y solo le ofrecieron un descuento que no le soluciona el disgusto"
+      },
+      "canales": {
+        "whatsapp": "Lo usa constantemente por su trabajo de domiciliario y para pedir comida",
+        "instagram": "Lo usa para ver contenido de motos y tutoriales de sistemas"
+      }
+    }
+  ],
+  "avisos": []
+}

@@ -1,0 +1,218 @@
+{
+  "nombre": "atencion-instagram-medellin",
+  "publico": "adultos de 20 a 45 años en Medellín y el Valle de Aburrá, de distintos oficios y estratos, que usan Instagram todos los días",
+  "marca": null,
+  "personas": [
+    {
+      "nombre": "Valentina Ospina",
+      "relato": "Valentina tiene 23 años y vive en un apartamento pequeño en Envigado que comparte con dos amigas de la universidad. Estudió diseño gráfico pero se salió en octavo semestre porque empezó a conseguir clientes por su cuenta haciendo logos e ilustraciones para emprendimientos de Instagram. Gana distinto cada mes: a veces le va bien y se compra tenis o se va de rumba a Parque Lleras, otras veces raspa para el arriendo y le toca pedirle prestado a su papá, que vive en Rionegro y todavía no entiende bien de qué trabaja su hija. Le fascina el tatuaje, tiene seis, y quiere hacerse uno grande en la espalda cuando junte la plata. Pasa horas viendo reels de diseñadores de otros países y guardando referencias en carpetas que nunca vuelve a abrir. Le preocupa no tener quincena fija ni seguridad social al día, aunque no lo dice mucho porque no quiere sonar quejumbrosa. Contesta WhatsApp de clientes a toda hora, incluso los domingos, porque le da miedo perder el trabajo. No conoce ninguna marca en particular cuando le muestran publicidad nueva: simplemente mira el diseño y el copy con ojo crítico, como colega, antes de pensar si le interesaría comprar algo.",
+      "rasgos": {
+        "apertura": "alto",
+        "responsabilidad": "bajo",
+        "extraversion": "alto",
+        "amabilidad": "medio",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "autodireccion",
+        "estimulacion",
+        "hedonismo"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con dos amigas diseñadoras, habla casi todo por WhatsApp con clientes y con su papá los domingos",
+        "entorno": "Envigado, estrato 4, apartamento arrendado cerca al parque",
+        "cultura": "Paisa, generación Z, no practicante de ninguna religión"
+      },
+      "situacion": {
+        "etapa_de_vida": "Independizándose, construyendo un negocio freelance sin estabilidad fija",
+        "preocupaciones": "No tener ingreso fijo ni seguridad social al día",
+        "momento_del_mes": "Mitad de mes, esperando que le paguen dos facturas pendientes",
+        "tiempo_y_paciencia": "Poca paciencia, decide en tres segundos de scroll si algo le llama la atención"
+      },
+      "marca": {
+        "relacion": "nunca_la_ha_oido",
+        "detalle": "No tiene ninguna referencia previa, la analiza como diseñadora antes que como consumidora"
+      },
+      "canales": {
+        "whatsapp": "Grupos de clientes y de amigas diseñadoras, revisa cada notificación",
+        "instagram": "Scroll constante de reels de diseño y de rumba, publica poco"
+      }
+    },
+    {
+      "nombre": "Carlos Muñoz",
+      "relato": "Carlos tiene 45 años y maneja un bus de servicio público en la ruta que conecta Bello con el centro de Medellín desde hace dieciocho años. Vive con su esposa, sus dos hijos adolescentes y su suegra en una casa propia en el barrio Niquía que terminaron de pagar hace poco. Empieza turno a las cinco de la mañana y termina pasadas las siete de la noche, así que el celular lo usa sobre todo en los semáforos y en las paradas largas. Le gusta el fútbol, es hincha del Nacional, y los domingos que no trabaja arma sancocho para toda la familia. Le preocupa la inseguridad en algunos tramos de su ruta y el precio de los repuestos del bus, que sube cada mes. Ahorra poquito pero constante en un fondo de empleados para la universidad de su hija mayor. No es de comprar por impulso: antes de gastar en algo nuevo pregunta en la casa, sobre todo a su esposa, que maneja las cuentas. Tiene Instagram porque su hijo se lo instaló para ver videos de mecánica automotriz y de rutas de buses de otros países, un gusto que nadie en su familia comparte. Cuando ve publicidad de una marca que no conoce, la mira rápido y sigue de largo, salvo que algo le llame la atención de verdad.",
+      "rasgos": {
+        "apertura": "bajo",
+        "responsabilidad": "alto",
+        "extraversion": "medio",
+        "amabilidad": "alto",
+        "neuroticismo": "bajo"
+      },
+      "valores": [
+        "seguridad",
+        "tradicion",
+        "benevolencia"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con esposa, dos hijos y suegra; las decisiones de plata se consultan en familia",
+        "entorno": "Bello, barrio Niquía, estrato 2, casa propia",
+        "cultura": "Paisa, generación X, católico practicante los domingos"
+      },
+      "situacion": {
+        "etapa_de_vida": "Consolidado en su trabajo, criando hijos adolescentes",
+        "preocupaciones": "Inseguridad en su ruta y el alza en repuestos del vehículo",
+        "momento_del_mes": "Fin de mes, esperando el pago quincenal para cubrir gastos fijos",
+        "tiempo_y_paciencia": "Poco tiempo libre, revisa el celular en pausas cortas del trabajo"
+      },
+      "marca": {
+        "relacion": "nunca_la_ha_oido",
+        "detalle": "No la conoce, la trataría como cualquier anuncio que pasa rápido en su feed"
+      },
+      "canales": {
+        "whatsapp": "Grupo familiar y grupo de compañeros conductores",
+        "instagram": "Videos cortos de mecánica y rutas, revisa en semáforos"
+      }
+    },
+    {
+      "nombre": "Daniela Restrepo",
+      "relato": "Daniela tiene 34 años y trabaja como enfermera jefe en un hospital de Itagüí, turnos rotativos que la dejan agotada la mayoría de las semanas. Vive sola desde que se separó hace dos años, en un apartamento pequeño que alquila cerca al hospital para no perder tiempo en buses. No tiene hijos, aunque su familia siempre le pregunta cuándo piensa tenerlos, algo que a ella no le interesa por ahora. Le gusta correr temprano antes del turno, tiene una rutina casi militar, y los fines de semana libres los dedica a dormir y a ver series coreanas, un gusto que sorprende a sus compañeras de trabajo. Gasta poco en ropa y mucho en comida a domicilio porque no le queda energía para cocinar. Le preocupa el estrés acumulado del trabajo y últimamente ha pensado en buscar terapia, algo que antes consideraba innecesario. Ahorra de forma disciplinada en un CDT que abrió con su papá, quien fue quien le enseñó a cuidar la plata desde joven. Contesta WhatsApp de su mamá y sus hermanas varias veces al día, es quien resuelve los problemas de salud de toda la familia por teléfono. Frente a marcas nuevas que aparecen en su feed, no tiene mucha paciencia: si no entiende rápido de qué se trata, sigue scrolleando.",
+      "rasgos": {
+        "apertura": "medio",
+        "responsabilidad": "alto",
+        "extraversion": "bajo",
+        "amabilidad": "alto",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "benevolencia",
+        "seguridad",
+        "conformidad"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive sola, habla a diario con mamá y hermanas, referente médica de la familia",
+        "entorno": "Itagüí, estrato 3, apartamento arrendado",
+        "cultura": "Paisa, millennial, católica no muy practicante"
+      },
+      "situacion": {
+        "etapa_de_vida": "Sola después de una separación, enfocada en su carrera",
+        "preocupaciones": "Estrés laboral acumulado por turnos rotativos",
+        "momento_del_mes": "Quincena, con algo de margen pero cuidando el CDT",
+        "tiempo_y_paciencia": "Muy poco tiempo libre, decide rápido si algo vale la pena mirar"
+      },
+      "marca": {
+        "relacion": "nunca_la_ha_oido",
+        "detalle": "Nunca ha escuchado de ella, la juzgaría por lo útil o clara que se vea el mensaje"
+      },
+      "canales": {
+        "whatsapp": "Grupo familiar y contactos del hospital para turnos",
+        "instagram": "Historias rápidas antes de dormir, series y recetas"
+      }
+    },
+    {
+      "nombre": "Andrés Zuluaga",
+      "relato": "Andrés tiene 28 años y trabaja como ingeniero de software para una empresa de Estados Unidos, todo remoto desde un apartamento en Laureles que comparte con su pareja, también ingeniera. Gana en dólares, algo que le permite un nivel de vida distinto al de la mayoría de sus amigos del colegio, pero trata de no hacerlo evidente porque le incomoda la desigualdad que ve en su propia cuadra. Le importa mucho hacer las cosas bien en el trabajo, se estresa si un proyecto no sale como esperaba, y por eso hace crossfit cuatro veces por semana para descargar la cabeza. Le gusta cocinar comida tailandesa, algo que aprendió solo viendo videos, y es el único de su grupo de amigos que no toma cerveza. Dedica parte de su tiempo libre a un voluntariado de enseñanza de programación para jóvenes de barrios populares, algo que empezó casi por casualidad y que ahora le importa de verdad. Su preocupación actual es si debería independizarse como freelance o seguir con la estabilidad del salario fijo. Tiene buena plata pero es cuidadoso, invierte parte en fondos y otra en experiencias como viajes cortos. Cuando ve publicidad de marcas que no conoce, la analiza casi como si fuera un producto digital: se fija en la propuesta de valor antes que en la estética.",
+      "rasgos": {
+        "apertura": "alto",
+        "responsabilidad": "alto",
+        "extraversion": "bajo",
+        "amabilidad": "medio",
+        "neuroticismo": "bajo"
+      },
+      "valores": [
+        "logro",
+        "autodireccion",
+        "universalismo"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su pareja, poco contacto con familia extendida, red de amigos de la universidad",
+        "entorno": "Laureles, Medellín, estrato 5, apartamento propio",
+        "cultura": "Paisa, millennial, agnóstico"
+      },
+      "situacion": {
+        "etapa_de_vida": "Estable laboralmente, evaluando un cambio de rumbo profesional",
+        "preocupaciones": "Decidir entre independizarse o mantener estabilidad laboral",
+        "momento_del_mes": "Sin afanes de plata, paga fija en dólares a mitad de mes",
+        "tiempo_y_paciencia": "Tiempo limitado pero analiza con calma lo que le interesa de verdad"
+      },
+      "marca": {
+        "relacion": "nunca_la_ha_oido",
+        "detalle": "No la conoce, la evaluaría con criterio casi profesional antes de interesarse"
+      },
+      "canales": {
+        "whatsapp": "Grupo de trabajo remoto y grupo del voluntariado",
+        "instagram": "Sigue cuentas de tecnología y de comida, publica poco personal"
+      }
+    },
+    {
+      "nombre": "Marisol Gómez",
+      "relato": "Marisol tiene 41 años y es dueña de una peluquería en Robledo que montó hace doce años con plata que ahorró trabajando como empleada en otro salón desde los dieciocho. Vive con su hija de dieciséis años y su mamá, que la ayuda con los oficios de la casa mientras ella trabaja de martes a domingo. Le gusta verse arreglada incluso en días normales, dice que es la mejor propaganda de su negocio, y gasta buena parte de su plata en cursos de coloración que dicta una marca internacional dos veces al año en Bogotá. Le preocupa la competencia de salones nuevos que abren cada vez más cerca y bajan precios, algo que la obliga a estar siempre atenta a lo que hacen las demás. Tiene un carácter fuerte, le gusta que le hagan caso en su salón y en su casa, y no le teme a decir lo que piensa aunque a veces eso le trae problemas con las empleadas. Los domingos en la noche, cuando cierra, se da el gusto de pedir comida cara y ver telenovelas sola en su cuarto. Usa Instagram todo el día para mostrar los trabajos del salón y mirar qué hacen las peluquerías de Bogotá y Cali. Frente a marcas que no conoce, se fija primero en si le sirven para el negocio antes que para ella misma.",
+      "rasgos": {
+        "apertura": "medio",
+        "responsabilidad": "alto",
+        "extraversion": "alto",
+        "amabilidad": "bajo",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "logro",
+        "poder",
+        "hedonismo"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con su hija y su mamá, decide sola las cosas del negocio",
+        "entorno": "Robledo, Medellín, estrato 2, local propio con vivienda arriba",
+        "cultura": "Paisa, generación X, católica de misa ocasional"
+      },
+      "situacion": {
+        "etapa_de_vida": "Empresaria consolidada, criando a su hija adolescente",
+        "preocupaciones": "Competencia de nuevos salones en el barrio",
+        "momento_del_mes": "Fin de mes, revisando cuentas del negocio antes de pagar nómina",
+        "tiempo_y_paciencia": "Poco tiempo pero le gusta detenerse si algo le sirve para el salón"
+      },
+      "marca": {
+        "relacion": "nunca_la_ha_oido",
+        "detalle": "No la conoce, evaluaría primero si tiene utilidad para su negocio"
+      },
+      "canales": {
+        "whatsapp": "Grupo de clientas frecuentes y proveedores de productos de belleza",
+        "instagram": "Publica trabajos del salón varias veces al día, mira cuentas de peluquería de otras ciudades"
+      }
+    },
+    {
+      "nombre": "Jhon Freider Arango",
+      "relato": "Jhon Freider tiene 20 años y estudia gastronomía en un instituto técnico de Medellín mientras trabaja de mesero los fines de semana en un restaurante de Sabaneta. Vive con su mamá y su hermano menor en un apartamento arrendado, su papá se fue a vivir a España hace tres años y le manda plata de vez en cuando. Le gusta el anime, algo que le da pena mencionar con sus compañeros del restaurante porque creen que es cosa de niños, pero tiene una colección de figuras que cuida como un tesoro. Sueña con tener su propio restaurante de comida fusión algún día, aunque sabe que eso está lejos todavía. Gasta la plata que gana en propinas casi toda en salidas con amigos, en cine y en comprar merch de sus series favoritas por internet. Le preocupa no tener claro si seguir estudiando o dedicarse de lleno a trabajar, porque la plata de ahora le hace falta ya. Su mamá es quien más opina en sus decisiones, aunque él cada vez toma más las suyas. Los fines de semana que no trabaja se va a jugar fútbol con el combo del barrio. Cuando algo le aparece en el feed y no conoce la marca, le da una mirada rápida, casi por curiosidad, y sigue si no le llama la atención en los primeros segundos.",
+      "rasgos": {
+        "apertura": "alto",
+        "responsabilidad": "medio",
+        "extraversion": "alto",
+        "amabilidad": "medio",
+        "neuroticismo": "medio"
+      },
+      "valores": [
+        "estimulacion",
+        "hedonismo",
+        "universalismo"
+      ],
+      "contexto": {
+        "circulo_cercano": "Vive con mamá y hermano menor, papá vive en España y opina poco",
+        "entorno": "Sabaneta, estrato 3, apartamento arrendado",
+        "cultura": "Paisa, generación Z, sin práctica religiosa definida"
+      },
+      "situacion": {
+        "etapa_de_vida": "Estudiando y trabajando a la vez, decidiendo su futuro",
+        "preocupaciones": "Indeciso entre seguir estudiando o trabajar tiempo completo",
+        "momento_del_mes": "Depende de las propinas del fin de semana, variable",
+        "tiempo_y_paciencia": "Poca paciencia, decide en segundos si algo le interesa"
+      },
+      "marca": {
+        "relacion": "nunca_la_ha_oido",
+        "detalle": "No la conoce, la miraría con curiosidad rápida antes de seguir scrolleando"
+      },
+      "canales": {
+        "whatsapp": "Grupo de amigos del barrio y del restaurante",
+        "instagram": "Ve reels de anime y de cocina, interactúa con memes"
+      }
+    }
+  ],
+  "avisos": []
+}

@@ -1,0 +1,45 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  python-tests:
+    name: Motor Python (unittest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias
+        run: python -m pip install --upgrade pip && pip install -r requirements.txt
+      - name: Correr pruebas unitarias
+        run: python -m unittest discover -s tests -v
+      - name: Validar casos del benchmark
+        run: python benchmarks/correr_benchmark.py --validar
+
+  web-tests:
+    name: Interfaz Web (Vitest + Build)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: web/package-lock.json
+      - name: Instalar dependencias
+        run: npm ci
+      - name: Correr Vitest
+        run: npm test
+      - name: Verificar TypeScript y Next.js build (modo mock)
+        env:
+          PREVIA_MODO: mock
+        run: npx tsc --noEmit && npm run build

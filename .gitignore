@@ -1,0 +1,24 @@
+# Llaves y configuración local
+.env
+
+# Pueden contener piezas de clientes que no están publicadas.
+# `/grupos/` va anclado: sin la barra también ignoraría casos/grupos/, los grupos fijos del banco.
+/grupos/
+simulaciones/
+comparaciones/
+
+# Corridas del banco de pruebas (se comparan localmente)
+resultados/
+
+# Mediciones de corridas reales: traen la pieza y cada respuesta cruda del modelo
+mediciones/
+
+# Caché de memoria viva de marcas (se ignora excepto las muestras fijas de demo)
+conocimiento/marcas/*.json
+!conocimiento/marcas/brasa-aburra.json
+
+
+# Python
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,16 @@
+{
+  "casos": [
+    {
+      "id": "promo-generica-instagram",
+      "nota": "Criterio 4. Una promoción genérica de un negocio que nadie conoce: al menos una persona no debería ni detenerse. El grupo se generó una vez con `publico`, `marca` y `relacion_marca` y quedó fijo en casos/grupos/. Todas usan Instagram, para que un ni_lo_vio no salga de no usar el canal.",
+      "publico": "adultos de 20 a 45 años en Medellín y el Valle de Aburrá, de distintos oficios y estratos, que usan Instagram todos los días",
+      "marca": null,
+      "n": 6,
+      "relacion_marca": null,
+      "grupo": "atencion-instagram-medellin",
+      "canal": "instagram",
+      "pieza": "Esta semana en Hamburguesas Don Pepe: combo doble con papas y gaseosa a solo $19.900. Válido de lunes a jueves. ¡Te esperamos! #Promo #Hamburguesas #Medellín",
+      "visual": "Foto de una hamburguesa doble con papas sobre fondo rojo, con el precio en letras grandes"
+    }
+  ]
+}

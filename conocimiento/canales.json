@@ -1,0 +1,193 @@
+{
+  "nota": "Heredado de agentes/knowledge/playbooks.json y agentes/prompt.md, reescrito. Un criterio dice cómo razonar frente a una pieza y no se verifica: se aplica. Un dato afirma algo del mercado colombiano y trae su estado: VERIFICADO (con fuente y fecha, se usa como dato) o SIN VERIFICAR (se buscó y no apareció fuente seria: se usa como hipótesis y no se gastan más búsquedas).",
+  "alcance_colombia": {
+    "estado": "VERIFICADO",
+    "fuente": "DataReportal, octubre 2025, sobre usuarios de internet en Colombia",
+    "dato": {"whatsapp": 92.1, "facebook": 87.8, "instagram": 83.2, "tiktok": 74.3, "youtube": 64.5},
+    "uso": "Sirve para una sola cosa: no descartar un canal diciendo que ya nadie lo usa. El alcance dice quién podría estar, no quién compra ni cómo reacciona una persona concreta."
+  },
+  "canales": {
+    "whatsapp": {
+      "nombre": "WhatsApp",
+      "criterio": "Espacio privado. Un mensaje de una marca ahí se siente como si alguien se metiera a la casa: la tolerancia a la presión de venta es la más baja de todos los canales. Quien se molesta no lo hace en público: se va callado o bloquea.",
+      "datos": [
+        {
+          "afirmacion": "Parece ser donde se cierra la venta en este mercado, mientras las redes funcionan como vitrina. La lista de difusión llega uno a uno; el grupo suele generar ruido y salidas.",
+          "estado": "SIN VERIFICAR",
+          "nota": "Buscado el 02/09/2026: solo blogs de marketing, ninguna encuesta seria. Hipótesis fuerte, no dato."
+        }
+      ],
+      "formatos": {
+        "directo_outbound": {
+          "nombre": "Mensaje Directo Saliente (Prospección)",
+          "es_pauta": true,
+          "criterio": "Mensaje uno a uno en buzón personal. Máxima sensibilidad a spam si no hubo consentimiento previo."
+        },
+        "click_to_whatsapp": {
+          "nombre": "Respuesta a Anuncio (Click-to-WhatsApp)",
+          "es_pauta": true,
+          "criterio": "El usuario hizo clic en un anuncio de Meta y espera respuesta inmediata, cercana y resolutiva."
+        },
+        "estado_canal": {
+          "nombre": "Estado / Canal",
+          "es_pauta": false,
+          "criterio": "Publicación pasiva en la pestaña de Novedades. Se consume por curiosidad sin invadir el chat privado."
+        }
+      }
+    },
+    "instagram": {
+      "nombre": "Instagram",
+      "criterio": "La gente espera ver marcas ahí, así que la promoción no incomoda por sí sola. Pero los comentarios son públicos y se escriben también para los demás que leen: quien reclama aquí lo hace más fuerte de lo que reclamaría en privado.",
+      "datos": [],
+      "formatos": {
+        "reels_ad": {
+          "nombre": "Reels Ad (Video Vertical)",
+          "es_pauta": true,
+          "criterio": "Video 9:16 de consumo ágil. Gancho obligatorio en los primeros 3 segundos; lectura de copy mínima."
+        },
+        "stories_ad": {
+          "nombre": "Stories Ad (Vertical Efímero)",
+          "es_pauta": true,
+          "criterio": "Formato de 15 segundos con sticker o enlace directo. Exige mensaje único y claro."
+        },
+        "feed_ad": {
+          "nombre": "Feed Ad (Imagen / Carrusel)",
+          "es_pauta": true,
+          "criterio": "Anuncio patrocinado en el feed. Imagen principal atractiva y texto secundario visible hasta 125 caracteres antes del corte."
+        },
+        "post_organico": {
+          "nombre": "Post Orgánico",
+          "es_pauta": false,
+          "criterio": "Publicación orgánica para seguidores; mayor tolerancia a narrativas de marca pero menor alcance no pago."
+        }
+      }
+    },
+    "facebook": {
+      "nombre": "Facebook",
+      "criterio": "Pesa el marco de comunidad. Los hilos son más largos y la gente se suma a lo que dijo otro: una queja atrae más quejas encima.",
+      "datos": [
+        {
+          "afirmacion": "Los grupos de compra-venta y Marketplace parecen un canal activo de comercio local.",
+          "estado": "SIN VERIFICAR",
+          "nota": "Buscado el 02/09/2026: nada específico de Colombia; probablemente es demasiado informal para aparecer en encuestas."
+        }
+      ],
+      "no_usar": [
+        "Que Facebook sea de adultos e Instagram de jóvenes. El agente lo corrigió el 02/09/2026: la alta penetración se confirma, pero no hay evidencia de esa brecha de edad para Colombia. Quién es la persona lo define ella, no el canal."
+      ],
+      "formatos": {
+        "feed_ad": {
+          "nombre": "Feed Ad (Imagen / Video con Enlace)",
+          "es_pauta": true,
+          "criterio": "Titular visible con botón de llamada a la acción. Alto escrutinio en comentarios públicos."
+        },
+        "stories_reels_ad": {
+          "nombre": "Stories / Reels Ad",
+          "es_pauta": true,
+          "criterio": "Consumo vertical rápido en la app móvil de Facebook."
+        },
+        "grupos_comunidad": {
+          "nombre": "Post en Grupos / Comunidades",
+          "es_pauta": false,
+          "criterio": "Espacio de debate temático o barrial. La pauta explícita es rechazada por moderadores y miembros."
+        }
+      }
+    },
+    "tiktok": {
+      "nombre": "TikTok",
+      "criterio": "Entorno hiperdinámico de estímulo inmediato. El usuario busca entretenimiento, humor o novedad y rechaza la publicidad corporativa rígida. Si los primeros 2 segundos no enganchan o huelen a anuncio tradicional, se desliza al siguiente video. Funciona el formato nativo, el audio en tendencia y el mensaje directo.",
+      "datos": [
+        {
+          "afirmacion": "Consumo predominantemente vertical (9:16) con audio encendido. La retención se define en los primeros 1 a 2 segundos; el copy es secundario al gancho visual.",
+          "estado": "VERIFICADO",
+          "fuente": "TikTok for Business Latam, 2025",
+          "nota": "Verificado en reporte de métricas oficiales de TikTok Latam 2025."
+        }
+      ],
+      "formatos": {
+        "in_feed_ad": {
+          "nombre": "In-Feed Video Ad (Subasta)",
+          "es_pauta": true,
+          "criterio": "Video vertical estándar con botón CTA inferior. Debe parecer contenido orgánico para evitar swipe inmediato."
+        },
+        "spark_ad": {
+          "nombre": "Spark Ad (Impulsado desde Creador)",
+          "es_pauta": true,
+          "criterio": "Pauta montada sobre un video real de creador o cuenta de marca, conservando interacciones orgánicas."
+        },
+        "video_organico": {
+          "nombre": "Video Orgánico de Marca",
+          "es_pauta": false,
+          "criterio": "Contenido sin pauta dependiente 100% del algoritmo de recomendación Para Ti."
+        }
+      }
+    },
+    "linkedin": {
+      "nombre": "LinkedIn",
+      "criterio": "La persona cuida cómo se ve profesionalmente. Lee preguntándose, sin darse cuenta, si engancharse con la pieza la haría ver bien o mal frente a sus colegas. La urgencia, los emojis y el tono emocional se leen como poco serios.",
+      "datos": [],
+      "formatos": {
+        "sponsored_content": {
+          "nombre": "Contenido Patrocinado (Feed)",
+          "es_pauta": true,
+          "criterio": "Anuncio en feed profesional. Enfoque B2B, credibilidad institucional o propuesta de valor laboral."
+        },
+        "inmail_patrocinado": {
+          "nombre": "Mensaje Directo (InMail Patrocinado)",
+          "es_pauta": true,
+          "criterio": "Mensaje pagado directo al buzón de mensajes. Se percibe invasivo si suena a venta masiva descarada."
+        },
+        "post_organico": {
+          "nombre": "Post Orgánico",
+          "es_pauta": false,
+          "criterio": "Publicación corporativa en red de contactos o página de empresa."
+        }
+      }
+    },
+    "email": {
+      "nombre": "Email",
+      "criterio": "Espacio semiprivado y con menos ruido, pero la persona ya está entrenada para detectar venta. El asunto se juzga en un segundo y con desconfianza por defecto.",
+      "datos": [],
+      "formatos": {
+        "newsletter_promocional": {
+          "nombre": "Campaña Promocional (Email Marketing)",
+          "es_pauta": true,
+          "criterio": "Envío masivo a lista de suscriptores. El asunto decide la apertura en 1 segundo; el cuerpo busca un clic directo."
+        },
+        "transaccional": {
+          "nombre": "Email Transaccional / Notificación",
+          "es_pauta": false,
+          "criterio": "Mensaje de servicio o actualización; alta tasa de apertura pero baja tolerancia a ofertas fuera de lugar."
+        }
+      }
+    },
+    "apps": {
+      "nombre": "Publicidad en Apps",
+      "criterio": "Espacio de tarea concreta dentro de una aplicación móvil (pagar, pedir comida, jugar o leer). Cualquier anuncio compite con la tarea en curso y se ignora o cierra en segundos si interrumpe sin ofrecer valor inmediato.",
+      "datos": [
+        {
+          "afirmacion": "En apps utilitarias (bancos, delivery, transporte) los usuarios tienen tolerancia muy baja a anuncios invasivos o pantallas completas.",
+          "estado": "SIN VERIFICAR",
+          "nota": "Hipótesis operativa basada en comportamiento observado en apps móviles en Colombia; pendiente de medir con casos reales."
+        }
+      ],
+      "formatos": {
+        "banner_in_app": {
+          "nombre": "Banner dentro de App (In-App)",
+          "es_pauta": true,
+          "criterio": "Tarjeta o banner dentro del inicio o flujo de una app móvil. Se escanea de reojo; requiere titular corto y beneficio obvio."
+        },
+        "intersticial_video": {
+          "nombre": "Intersticial / Pantalla completa",
+          "es_pauta": true,
+          "criterio": "Interrupción a pantalla completa entre pantallas o niveles. Alta fricción: el usuario busca la X en 2 segundos salvo que el gancho sea muy relevante."
+        },
+        "notificacion_push": {
+          "nombre": "Notificación Push (propia)",
+          "es_pauta": false,
+          "criterio": "Alerta directa en la pantalla bloqueada enviada por la propia app. Se decide en 1 segundo si se abre o se desliza para borrar."
+        }
+      }
+    }
+  }
+}

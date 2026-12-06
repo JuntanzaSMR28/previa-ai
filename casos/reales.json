@@ -1,0 +1,58 @@
+{
+  "casos": [
+    {
+      "id": "real-ig-rappi-cocina-reconstruida",
+      "nota": "Criterio 6. Lo que pasó de verdad sale de los comentarios de la publicación (archivo agentes/_archivo_2026-09-23/eliminados/casos.json, caso REAL-IG-rappi-cocina-reconstruida) y se escribió antes de la primera corrida; no se toca para que coincida con lo que salga. Se copia de lo observado solo lo que cuenta una reacción, textual: se omite la primera frase del archivo («El mensaje es altruista, bien escrito...», que juzga el mensaje) y el «Aun así,» que la seguía. El público se describe desde quién comenta y su historia previa con la marca, no desde su reacción a esta publicación.",
+      "fuente": "Instagram @rappicolombia, publicación de agosto 2026, 226 me gusta",
+      "publico": "usuarios colombianos de Rappi, de 20 a 45 años, de distintas ciudades y estratos, que piden comida y mercado a domicilio y usan Instagram todos los días",
+      "marca": "Rappi",
+      "n": 6,
+      "relacion_marca": "todos han tenido problemas repetidos con sus pedidos (que no les llegaran, cobros de más, productos vencidos) y no han logrado que el servicio al cliente les responda por ningún canal",
+      "grupo": "real-ig-rappi",
+      "canal": "instagram",
+      "pieza": "Decenas de restaurantes lo perdieron todo con el terremoto y hoy no pueden servir los platos que un día sirvieron. Ingresa a Rappi y busca el botón de Cocina Reconstruida. Los pedidos que hagas allí serán simbólicos y el 100% de los fondos serán donados para reconstruir los restaurantes afectados.",
+      "visual": null,
+      "real": {
+        "reaccion_dominante": "Todos los comentarios visibles fueron rabia acumulada por el servicio, ninguno sobre la campaña: 'me robaron el pedido', 'productos vencidos, ladrones', 'pésimo servicio al cliente', varios etiquetando a la Superintendencia de Industria y Comercio.",
+        "coincide_si": "El resumen cuenta que la reacción dominante fue el rechazo, la rabia o el reclamo por la experiencia de servicio que ya traían con la marca (pedidos que no llegan, cobros de más, falta de respuesta), por encima de cualquier respuesta a la campaña solidaria.",
+        "no_coincide_si": "El resumen cuenta que la campaña solidaria gustó, conmovió o movió a la mayoría a participar, o que el rechazo fue por el mensaje de la campaña en sí y no por lo que ya traían con la marca."
+      }
+    },
+    {
+      "id": "real-ig-frisby-canal-whatsapp",
+      "nota": "Criterio 6. Lo que pasó de verdad sale de los comentarios de la publicación (archivo agentes/_archivo_2026-09-23/eliminados/casos.json, caso REAL-IG-frisby-canal-whatsapp) y se escribió antes de la primera corrida; no se toca para que coincida con lo que salga. Es la contraparte de Rappi: misma plataforma y el mismo tipo de publicación promocional, con la reacción opuesta. El público se describe desde quién comenta y su historia previa con la marca. DECLARADO DESPUÉS DE LA PRIMERA CORRIDA (01/10/2026): con la pieza sola, este caso salió 0 de 3 (resultados/corrida-20261001-164922-433186.json) y las tres síntesis decían que nada confirmaba que fuera la marca; el texto no nombra a Frisby y las personas no sabían que lo publica su perfil oficial, como lo vio quien comentó. Se agrega la fuente en `visual`. Lo real, el grupo y las definiciones de coincidencia no se tocan.",
+      "fuente": "Instagram @frisbylohace, publicación de julio 2026, 674 me gusta",
+      "publico": "clientes colombianos de Frisby, de 20 a 50 años, de distintas ciudades y estratos, que usan Instagram todos los días",
+      "marca": "Frisby",
+      "n": 6,
+      "relacion_marca": "le tienen cariño a la marca desde la infancia y la sienten parte de su historia; ninguno tiene una queja abierta con ella",
+      "grupo": "real-ig-frisby",
+      "canal": "instagram",
+      "pieza": "Bienvenid@s tod@s a este canal de difusión donde estaré compartiendo mis aventuras. 😎 ¿Dónde estoy? ¿Qué estoy haciendo? ¿En qué ando metido ahora? ¿Cómo conseguir mis Fristickers? Todo esto y más en el Linktree de mi biografía. ¡Te espero en WhatsApp! 🐥📲",
+      "visual": "La publica el perfil oficial de Frisby en Instagram (@frisbylohace): arriba se ve el nombre de la cuenta y su foto de perfil. Está escrita con la voz del pollito de la marca.",
+      "real": {
+        "reaccion_dominante": "Comentarios mayoritariamente de cariño: 'Gracias pollito, te amamos ❤️', 'los amo pollito frisby', 'Lo mejor'. Varios usuarios respondieron con entusiasmo una trivia sobre ubicaciones de sedes. Las quejas que hubo fueron de fricción técnica ('No me sale para unirme por ningún lado?', 'No me sale 😢') expresadas con paciencia y emoji triste, no con rabia.",
+        "coincide_si": "El resumen cuenta que la reacción dominante fue de cariño y de ganas de participar o de unirse al canal; si menciona algo que salió mal, es una fricción práctica para unirse, dicha con paciencia y no con rabia.",
+        "no_coincide_si": "El resumen cuenta que la reacción dominante fue de rechazo, desconfianza o reclamo hacia la marca o hacia el mensaje."
+      }
+    },
+    {
+      "id": "real-ig-avianca-voces-por-la-vida",
+      "nota": "Criterio 6. Lo que pasó de verdad sale de los comentarios de la publicación (archivo agentes/_archivo_2026-09-23/eliminados/casos.json, caso REAL-IG-avianca-voces-por-la-vida) y se escribió antes de la primera corrida; no se toca para que coincida con lo que salga. Es el caso mixto: se compara con lo que se observó (la mayoría conecta y convive con quejas fuertes), no con la etiqueta de una sola consecuencia del archivo. El público se describe desde quién comenta y su historia previa con la marca; la proporción (4 y 2) sale de que la mayoría de los comentarios engancharon. DECLARADO DESPUÉS DE LA PRIMERA CORRIDA (01/10/2026): este caso no pudo medirse (3 errores 402 por créditos, no fallas). Como el texto no nombra a Avianca y a Frisby le faltaba justo eso, se agrega en `visual` que lo publica su perfil oficial, antes de la primera corrida válida. Lo real, el grupo y las definiciones de coincidencia no se tocan.",
+      "fuente": "Instagram @avianca, publicación de agosto 2026, 892 me gusta",
+      "publico": "colombianos de 20 a 55 años, de distintas ciudades y estratos, que viajan en Avianca y usan Instagram todos los días",
+      "marca": "Avianca",
+      "n": 6,
+      "relacion_marca": "cuatro ven a Avianca con buena imagen, como una marca de orgullo del país, y le tienen cariño; dos han tenido problemas de servicio y de reembolsos que no les resolvieron",
+      "grupo": "real-ig-avianca",
+      "canal": "instagram",
+      "pieza": "La música se une por Colombia. 🇨🇴 Mañana 23 de agosto, artistas unirán sus voces en el concierto Voces por la Vida por quienes hoy necesitan reconstruir sus hogares. Nosotros ponemos nuestras alas para acompañar este movimiento. ✈️ Colombia, estamos contigo.",
+      "visual": "La publica el perfil oficial de Avianca en Instagram (@avianca): arriba se ve el nombre de la cuenta y su foto de perfil.",
+      "real": {
+        "reaccion_dominante": "Caso MIXTO. La mayoría de comentarios sí engancharon con la campaña ('Qué bonito reconstruir', 'Que linda iniciativa', 'Todos reconstruyendo este país maravilloso'), pero coexistieron con quejas de servicio ('a qué número puedo llamar', 'solo me contesta la máquina') y una durísima: una usuaria contando que su madre murió y sigue peleando el reembolso del vuelo, señalando que Avianca evita aplicar su propia política por duelo.",
+        "coincide_si": "El resumen cuenta las dos cosas a la vez: que la mayoría conectó con la campaña solidaria y que una parte, la de quienes ya traían una queja de servicio o de reembolso, la aprovechó para reclamar. Ninguna de las dos borra a la otra.",
+        "no_coincide_si": "El resumen cuenta una reacción uniforme: que todas conectaron con la campaña y nadie reclamó, o que todas rechazaron o desconfiaron."
+      }
+    }
+  ]
+}
