@@ -42,4 +42,4 @@ jobs:
       - name: Verificar TypeScript y Next.js build (modo mock)
         env:
           PREVIA_MODO: mock
-        run: npx tsc --noEmit && npm run build
+        run: npx next typegen && npx tsc --noEmit && npm run build
